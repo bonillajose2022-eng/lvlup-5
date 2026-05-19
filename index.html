@@ -4,245 +4,270 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Future Forms in English – A2 Level</title>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --will: #4361ee;
-    --going: #f72585;
-    --pres-cont: #7209b7;
-    --pres-simp: #06d6a0;
-    --bg: #f0f4ff;
-    --card: #ffffff;
+    --will: #3b5bdb;
+    --going: #d6336c;
+    --pres-cont: #6741d9;
+    --pres-simp: #099268;
+    --an-primary: #d9480f;
+    --an-secondary: #0b7285;
+    --an-accent: #f08c00;
+    --bg: #f7f8fb;
+    --surface: #ffffff;
     --text: #1a1a2e;
     --muted: #6b7280;
-    --accent: #ffd166;
-    --radius: 18px;
-    --shadow: 0 8px 32px rgba(67,97,238,0.13);
+    --border: #e5e7eb;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+    --shadow-lg: 0 12px 40px rgba(0,0,0,0.08);
+    --radius: 14px;
+    --radius-sm: 10px;
   }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+  *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
   body {
     font-family: 'Nunito', sans-serif;
     background: var(--bg);
     color: var(--text);
     min-height: 100vh;
-    line-height: 1.7;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
   }
 
-  /* ===== HEADER ===== */
+  /* ============ HEADER ============ */
   header {
-    background: linear-gradient(135deg, #4361ee 0%, #7209b7 50%, #f72585 100%);
-    color: #fff;
-    padding: 60px 20px 50px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 24px 22px;
   }
-  header::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.06'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-    pointer-events: none;
-  }
-  .header-badge {
-    display: inline-block;
-    background: rgba(255,255,255,0.2);
-    border: 2px solid rgba(255,255,255,0.4);
-    color: #fff;
-    font-size: 0.82rem;
-    font-weight: 800;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    padding: 6px 20px;
-    border-radius: 50px;
-    margin-bottom: 20px;
-  }
-  header h1 {
-    font-family: 'Poppins', sans-serif;
-    font-size: clamp(2rem, 6vw, 3.8rem);
-    font-weight: 800;
-    line-height: 1.15;
-    margin-bottom: 16px;
-    text-shadow: 0 4px 20px rgba(0,0,0,0.2);
-  }
-  header h1 span { color: var(--accent); }
-  header p {
-    font-size: 1.1rem;
-    opacity: 0.92;
-    max-width: 600px;
-    margin: 0 auto 28px;
-  }
-  .header-pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: center;
-  }
-  .pill {
-    background: rgba(255,255,255,0.22);
-    border: 1.5px solid rgba(255,255,255,0.5);
-    color: #fff;
-    padding: 6px 18px;
-    border-radius: 50px;
-    font-size: 0.88rem;
-    font-weight: 700;
-  }
-
-  /* ===== NAV ===== */
-  nav {
-    background: #fff;
-    border-bottom: 2px solid #e8eaf6;
-    padding: 0 20px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
-  }
-  .nav-inner {
+  .header-inner {
     max-width: 1100px;
     margin: 0 auto;
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .brand h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 2px;
+  }
+  .brand p {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .level-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, var(--will), var(--pres-cont));
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    text-transform: uppercase;
+  }
+
+  /* ============ TAB NAVIGATION ============ */
+  .tab-bar {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: var(--shadow-sm);
+  }
+  .tab-bar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
     gap: 4px;
     overflow-x: auto;
-    padding: 10px 0;
     scrollbar-width: none;
   }
-  .nav-inner::-webkit-scrollbar { display: none; }
-  nav a {
-    white-space: nowrap;
-    color: var(--text);
-    text-decoration: none;
+  .tab-bar-inner::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    background: none;
+    border: none;
+    padding: 16px 18px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.92rem;
     font-weight: 700;
-    font-size: 0.82rem;
-    padding: 7px 14px;
-    border-radius: 10px;
-    transition: all .2s;
-  }
-  nav a:hover { background: #e8eaf6; color: var(--will); }
-
-  /* ===== MAIN LAYOUT ===== */
-  main { max-width: 1100px; margin: 0 auto; padding: 40px 20px 60px; }
-  section { margin-bottom: 60px; }
-  .section-title {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.7rem;
-    font-weight: 800;
-    margin-bottom: 26px;
+    color: var(--muted);
+    cursor: pointer;
+    position: relative;
+    white-space: nowrap;
+    transition: color .2s;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 7px;
   }
-  .section-title .icon {
-    width: 44px; height: 44px;
-    border-radius: 12px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.3rem;
-    flex-shrink: 0;
+  .tab-btn:hover { color: var(--text); }
+  .tab-btn.active { color: var(--will); }
+  .tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+    right: 12px;
+    height: 3px;
+    background: var(--will);
+    border-radius: 3px 3px 0 0;
+  }
+  .tab-btn .ico { font-size: 1rem; }
+
+  /* ============ MAIN ============ */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 36px 24px 80px;
+  }
+  .tab-panel { display: none; animation: fadeIn .35s ease; }
+  .tab-panel.active { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
   }
 
-  /* ===== FORM CARDS ===== */
+  /* ============ SECTION HEADINGS ============ */
+  .section-head { margin-bottom: 28px; }
+  .section-head h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+  }
+  .section-head p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    max-width: 640px;
+  }
+
+  /* ============ GRAMMAR CARDS ============ */
   .forms-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 22px;
+    gap: 18px;
+    margin-bottom: 40px;
   }
   .form-card {
-    background: var(--card);
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 28px 24px;
-    box-shadow: var(--shadow);
-    border-top: 6px solid;
-    transition: transform .25s, box-shadow .25s;
+    padding: 24px;
+    transition: transform .2s, box-shadow .2s;
     position: relative;
     overflow: hidden;
   }
-  .form-card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(67,97,238,0.18); }
-  .form-card.will { border-color: var(--will); }
-  .form-card.going { border-color: var(--going); }
-  .form-card.pres-cont { border-color: var(--pres-cont); }
-  .form-card.pres-simp { border-color: var(--pres-simp); }
-  .form-card .badge {
+  .form-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--accent-color, var(--will));
+  }
+  .form-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .form-card.will       { --accent-color: var(--will); }
+  .form-card.going      { --accent-color: var(--going); }
+  .form-card.pres-cont  { --accent-color: var(--pres-cont); }
+  .form-card.pres-simp  { --accent-color: var(--pres-simp); }
+  .form-card .tag {
     display: inline-block;
-    padding: 4px 14px;
-    border-radius: 50px;
-    font-size: 0.75rem;
+    font-size: 0.7rem;
     font-weight: 800;
-    color: #fff;
-    margin-bottom: 14px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 10px;
   }
-  .will .badge { background: var(--will); }
-  .going .badge { background: var(--going); }
-  .pres-cont .badge { background: var(--pres-cont); }
-  .pres-simp .badge { background: var(--pres-simp); }
-  .form-card h3 { font-family: 'Poppins', sans-serif; font-size: 1.2rem; font-weight: 800; margin-bottom: 10px; }
-  .form-card .use-box {
-    background: #f8f9ff;
-    border-radius: 10px;
-    padding: 10px 14px;
-    margin-bottom: 12px;
+  .form-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .form-card .use-note {
     font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 12px;
+    line-height: 1.55;
   }
-  .form-card .use-box strong { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 4px; }
   .form-card .structure {
-    font-family: monospace;
-    font-size: 0.85rem;
-    background: #1a1a2e;
-    color: #ffd166;
+    font-family: ui-monospace, monospace;
+    font-size: 0.78rem;
+    background: #f1f3f9;
+    color: var(--text);
     padding: 8px 12px;
     border-radius: 8px;
     margin-bottom: 12px;
+    border-left: 3px solid var(--accent-color);
   }
-  .form-card .examples { font-size: 0.9rem; }
-  .form-card .examples li {
+  .form-card .examples {
     list-style: none;
-    padding: 4px 0 4px 20px;
+    font-size: 0.88rem;
+    margin-bottom: 12px;
+  }
+  .form-card .examples li {
+    padding: 3px 0 3px 16px;
     position: relative;
-    color: var(--muted);
+    color: var(--text);
   }
   .form-card .examples li::before {
-    content: '→';
+    content: '–';
     position: absolute;
     left: 0;
+    color: var(--accent-color);
     font-weight: 700;
   }
-  .will .examples li::before { color: var(--will); }
-  .going .examples li::before { color: var(--going); }
-  .pres-cont .examples li::before { color: var(--pres-cont); }
-  .pres-simp .examples li::before { color: var(--pres-simp); }
-  .use-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .use-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .use-tag {
     font-size: 0.72rem;
     font-weight: 700;
     padding: 3px 10px;
     border-radius: 20px;
-    border: 1.5px solid;
+    background: color-mix(in srgb, var(--accent-color) 10%, white);
+    color: var(--accent-color);
   }
-  .will .use-tag { border-color: var(--will); color: var(--will); background: #eef0ff; }
-  .going .use-tag { border-color: var(--going); color: var(--going); background: #fff0f8; }
-  .pres-cont .use-tag { border-color: var(--pres-cont); color: var(--pres-cont); background: #f3eeff; }
-  .pres-simp .use-tag { border-color: var(--pres-simp); color: var(--pres-simp); background: #edfff8; }
 
-  /* ===== TABLE ===== */
-  .table-wrap { overflow-x: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
-  table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.92rem; }
+  /* ============ COMPARISON TABLE ============ */
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
   th {
-    background: #1a1a2e;
-    color: #fff;
+    background: #f1f3f9;
+    color: var(--text);
     padding: 14px 18px;
     text-align: left;
     font-family: 'Poppins', sans-serif;
-    font-size: 0.82rem;
+    font-size: 0.74rem;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--border);
   }
-  td { padding: 13px 18px; border-bottom: 1px solid #f0f4ff; vertical-align: top; }
+  td { padding: 14px 18px; border-bottom: 1px solid var(--border); vertical-align: top; }
   tr:last-child td { border-bottom: none; }
-  tr:hover td { background: #f8f9ff; }
+  tr:hover td { background: #fafbfd; }
   .form-label {
     display: inline-block;
-    padding: 3px 12px;
-    border-radius: 30px;
-    font-size: 0.78rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.72rem;
     font-weight: 800;
     color: #fff;
     white-space: nowrap;
@@ -252,147 +277,187 @@
   .fl-pc { background: var(--pres-cont); }
   .fl-ps { background: var(--pres-simp); }
   .code-inline {
-    font-family: monospace;
-    background: #1a1a2e;
-    color: #ffd166;
-    padding: 3px 8px;
-    border-radius: 5px;
-    font-size: 0.82rem;
+    font-family: ui-monospace, monospace;
+    background: #f1f3f9;
+    color: var(--text);
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 0.8rem;
   }
 
-  /* ===== VIDEOS ===== */
+  /* ============ VIDEOS ============ */
   .videos-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 24px;
+    gap: 20px;
   }
   .video-card {
-    background: #fff;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: var(--radius);
     overflow: hidden;
-    box-shadow: var(--shadow);
-    transition: transform .25s;
+    transition: box-shadow .2s, transform .2s;
   }
-  .video-card:hover { transform: translateY(-4px); }
-  .video-card iframe {
-    width: 100%;
-    height: 215px;
-    display: block;
-    border: none;
-  }
+  .video-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+  .video-card iframe { width: 100%; height: 220px; display: block; border: none; }
   .video-info { padding: 16px 20px; }
-  .video-info h4 { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 0.98rem; margin-bottom: 6px; }
+  .video-info h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 0.98rem;
+    margin-bottom: 4px;
+  }
   .video-info p { font-size: 0.84rem; color: var(--muted); }
 
-  /* ===== EXERCISE CARDS ===== */
-  .ex-card {
-    background: var(--card);
-    border-radius: var(--radius);
-    padding: 32px 28px;
-    box-shadow: var(--shadow);
-    margin-bottom: 28px;
-    border-left: 6px solid;
-    animation: fadeIn .5s ease;
+  /* ============ PRACTICE SUB-TABS ============ */
+  .practice-toolbar {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 24px;
+    scrollbar-width: none;
+    border-bottom: 1px solid var(--border);
   }
-  @keyframes fadeIn { from { opacity:0; transform: translateY(14px); } to { opacity:1; transform: none; } }
-  .ex-card.ex-mc { border-color: var(--will); }
-  .ex-card.ex-fill { border-color: var(--going); }
-  .ex-card.ex-match { border-color: var(--pres-cont); }
-  .ex-card.ex-read { border-color: var(--pres-simp); }
-  .ex-card.ex-correct { border-color: #f4a261; }
-  .ex-card.ex-identify { border-color: #2ec4b6; }
-  .ex-card.ex-complete { border-color: #e63946; }
-  .ex-card.ex-write { border-color: #6a994e; }
+  .practice-toolbar::-webkit-scrollbar { display: none; }
+  .ex-pill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 8px 14px;
+    border-radius: 50px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.83rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all .15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .ex-pill:hover { color: var(--text); border-color: #c4c8d2; }
+  .ex-pill.active {
+    background: var(--text);
+    color: #fff;
+    border-color: var(--text);
+  }
+  .ex-pill .num {
+    background: rgba(255,255,255,0.15);
+    color: inherit;
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: 800;
+  }
+  .ex-pill:not(.active) .num {
+    background: #f1f3f9;
+    color: var(--muted);
+  }
+
+  /* ============ EXERCISE CARDS ============ */
+  .ex-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 30px;
+    box-shadow: var(--shadow-sm);
+    animation: fadeIn .35s ease;
+  }
   .ex-header {
     display: flex;
     align-items: flex-start;
     gap: 14px;
     margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
   }
   .ex-num {
     width: 40px; height: 40px;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--ex-c1, var(--will)), var(--ex-c2, var(--pres-cont)));
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-family: 'Poppins', sans-serif;
     font-weight: 800;
     font-size: 0.95rem;
-    color: #fff;
     flex-shrink: 0;
   }
-  .ex-mc .ex-num { background: var(--will); }
-  .ex-fill .ex-num { background: var(--going); }
-  .ex-match .ex-num { background: var(--pres-cont); }
-  .ex-read .ex-num { background: var(--pres-simp); }
-  .ex-correct .ex-num { background: #f4a261; }
-  .ex-identify .ex-num { background: #2ec4b6; }
-  .ex-complete .ex-num { background: #e63946; }
-  .ex-write .ex-num { background: #6a994e; }
-  .ex-title { font-family: 'Poppins', sans-serif; font-size: 1.2rem; font-weight: 800; }
+  .ex-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
   .ex-type-tag {
     font-size: 0.72rem;
-    font-weight: 800;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1.5px;
     color: var(--muted);
-    margin-top: 2px;
   }
   .instructions {
-    background: linear-gradient(135deg, #e8eaf6, #eef0ff);
+    background: #f1f3f9;
     border-radius: 10px;
     padding: 12px 16px;
-    margin-bottom: 18px;
-    font-size: 0.9rem;
-    border-left: 4px solid var(--will);
+    margin-bottom: 16px;
+    font-size: 0.88rem;
+    border-left: 3px solid var(--will);
   }
   .instructions strong { color: var(--will); }
   .example-box {
-    background: #fffbea;
-    border: 1.5px dashed #ffd166;
+    background: #fffbeb;
+    border: 1px dashed #f59e0b;
     border-radius: 10px;
-    padding: 10px 16px;
-    margin-bottom: 20px;
-    font-size: 0.88rem;
+    padding: 10px 14px;
+    margin-bottom: 22px;
+    font-size: 0.86rem;
   }
   .example-box strong { color: #b45309; }
 
-  /* Multiple Choice */
+  /* ============ MULTIPLE CHOICE ============ */
   .mc-question { margin-bottom: 22px; }
-  .mc-question p { font-weight: 700; margin-bottom: 10px; font-size: 0.95rem; }
+  .mc-question p { font-weight: 700; margin-bottom: 10px; font-size: 0.94rem; }
   .mc-options { display: flex; flex-direction: column; gap: 8px; }
   .mc-opt {
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 10px 16px;
-    border: 2px solid #e2e8f0;
+    padding: 11px 16px;
+    border: 1.5px solid var(--border);
     border-radius: 10px;
     cursor: pointer;
-    transition: all .2s;
+    transition: all .15s;
     font-size: 0.9rem;
-    background: #fff;
+    background: var(--surface);
   }
-  .mc-opt:hover { border-color: var(--will); background: #eef0ff; }
-  .mc-opt input[type=radio] { accent-color: var(--will); width: 17px; height: 17px; }
-  .mc-opt.correct { border-color: #06d6a0; background: #edfff8; }
-  .mc-opt.wrong { border-color: #f72585; background: #fff0f8; }
+  .mc-opt:hover { border-color: var(--will); background: #f8faff; }
+  .mc-opt input[type=radio] { accent-color: var(--will); width: 16px; height: 16px; }
+  .mc-opt.correct { border-color: var(--pres-simp); background: #ecfdf5; }
+  .mc-opt.wrong { border-color: var(--going); background: #fef2f2; }
 
-  /* Fill in the blanks */
+  /* ============ FILL ============ */
   .fill-sentence {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 6px;
-    margin-bottom: 16px;
-    font-size: 0.95rem;
-    line-height: 2.2;
+    gap: 5px;
+    margin-bottom: 14px;
+    font-size: 0.94rem;
+    line-height: 2.1;
   }
   .blank-input {
     border: none;
-    border-bottom: 2.5px solid var(--going);
-    padding: 4px 10px;
+    border-bottom: 2px solid var(--going);
+    padding: 3px 9px;
     font-family: 'Nunito', sans-serif;
-    font-size: 0.95rem;
-    width: 130px;
+    font-size: 0.94rem;
+    width: 140px;
     background: transparent;
     color: var(--text);
     outline: none;
@@ -400,358 +465,726 @@
     transition: border-color .2s;
   }
   .blank-input:focus { border-bottom-color: var(--will); }
-  .blank-input.correct { border-bottom-color: #06d6a0; background: #edfff8; border-radius: 6px 6px 0 0; }
-  .blank-input.wrong { border-bottom-color: #f72585; background: #fff0f8; border-radius: 6px 6px 0 0; }
+  .blank-input.correct { border-bottom-color: var(--pres-simp); background: #ecfdf5; border-radius: 5px 5px 0 0; }
+  .blank-input.wrong { border-bottom-color: var(--going); background: #fef2f2; border-radius: 5px 5px 0 0; }
 
-  /* Matching */
+  /* ============ MATCHING ============ */
   .match-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12px;
     margin-bottom: 10px;
   }
-  @media (max-width: 500px) { .match-grid { grid-template-columns: 1fr; } }
-  .match-col { display: flex; flex-direction: column; gap: 10px; }
+  @media (max-width: 520px) { .match-grid { grid-template-columns: 1fr; } }
+  .match-col { display: flex; flex-direction: column; gap: 9px; }
   .match-item {
-    padding: 12px 16px;
+    padding: 12px 14px;
     border-radius: 10px;
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     font-weight: 600;
     cursor: pointer;
-    transition: all .2s;
-    border: 2px solid #e2e8f0;
-    background: #fff;
+    transition: all .15s;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
     user-select: none;
+    line-height: 1.4;
   }
-  .match-left { border-color: var(--pres-cont); color: var(--pres-cont); background: #f3eeff; }
-  .match-right { border-color: #e2e8f0; }
-  .match-item.selected { box-shadow: 0 0 0 3px var(--pres-cont); }
-  .match-item.matched { border-color: #06d6a0; background: #edfff8; color: #065f46; cursor: default; }
-  .match-item.wrong-match { border-color: #f72585; background: #fff0f8; animation: shake .4s; }
-  @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-8px)} 75%{transform:translateX(8px)} }
+  .match-left { border-color: var(--pres-cont); color: var(--pres-cont); background: #f5f0ff; }
+  .match-item.selected { box-shadow: 0 0 0 2.5px var(--pres-cont); }
+  .match-item.matched { border-color: var(--pres-simp); background: #ecfdf5; color: #065f46; cursor: default; }
+  .match-item.wrong-match { border-color: var(--going); background: #fef2f2; animation: shake .4s; }
+  @keyframes shake {
+    0%,100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
 
-  /* Reading */
+  /* ============ READING PASSAGE ============ */
   .reading-passage {
-    background: linear-gradient(135deg, #f0f4ff, #f3eeff);
+    background: #f8faff;
+    border: 1px solid #e0e7ff;
     border-radius: 12px;
     padding: 22px 24px;
-    margin-bottom: 20px;
-    font-size: 0.93rem;
-    line-height: 1.85;
-    border: 1px solid #dde3ff;
+    margin-bottom: 22px;
+    font-size: 0.92rem;
+    line-height: 1.8;
   }
-  .reading-passage h4 { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 1rem; margin-bottom: 10px; color: var(--will); }
+  .reading-passage h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: var(--will);
+  }
+  .hl-will { color: var(--will); font-weight: 700; }
+  .hl-going { color: var(--going); font-weight: 700; }
+  .hl-pc { color: var(--pres-cont); font-weight: 700; }
+  .hl-ps { color: var(--pres-simp); font-weight: 700; }
 
-  /* Correct the Mistake */
+  /* ============ CORRECT MISTAKES ============ */
   .mistake-item {
-    background: #fff0f4;
-    border: 2px solid #f72585;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
     border-radius: 10px;
-    padding: 14px 18px;
-    margin-bottom: 14px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
   }
-  .mistake-sentence { font-size: 0.95rem; margin-bottom: 10px; font-weight: 600; }
-  .mistake-sentence .wrong-word { text-decoration: line-through; color: #f72585; font-weight: 800; }
+  .mistake-sentence { font-size: 0.93rem; margin-bottom: 10px; font-weight: 600; }
   .correction-input {
     border: none;
-    border-bottom: 2.5px solid #f4a261;
-    padding: 4px 10px;
+    border-bottom: 2px solid #f59e0b;
+    padding: 4px 9px;
     font-family: 'Nunito', sans-serif;
-    font-size: 0.9rem;
-    width: 200px;
+    font-size: 0.89rem;
+    width: 240px;
+    max-width: 100%;
     background: transparent;
     outline: none;
   }
-  .correction-input.correct { border-bottom-color: #06d6a0; background: #edfff8; border-radius: 5px 5px 0 0; }
-  .correction-input.wrong { border-bottom-color: #f72585; background: #fff0f8; border-radius: 5px 5px 0 0; }
+  .correction-input.correct { border-bottom-color: var(--pres-simp); background: #ecfdf5; border-radius: 5px 5px 0 0; }
+  .correction-input.wrong { border-bottom-color: var(--going); background: #fef2f2; border-radius: 5px 5px 0 0; }
 
-  /* Identify */
+  /* ============ IDENTIFY ============ */
   .identify-item {
-    background: #f0fdfc;
-    border: 2px solid #2ec4b6;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
     border-radius: 10px;
-    padding: 14px 18px;
-    margin-bottom: 14px;
+    padding: 13px 16px;
+    margin-bottom: 12px;
   }
-  .identify-sentence { font-size: 0.95rem; margin-bottom: 10px; font-weight: 600; }
+  .identify-sentence { font-size: 0.93rem; margin-bottom: 10px; font-weight: 600; }
   .identify-select {
-    padding: 7px 14px;
-    border: 2px solid #2ec4b6;
+    padding: 8px 14px;
+    border: 1.5px solid #2dd4bf;
     border-radius: 8px;
     font-family: 'Nunito', sans-serif;
-    font-size: 0.88rem;
+    font-size: 0.87rem;
     background: #fff;
     color: var(--text);
     cursor: pointer;
     outline: none;
   }
-  .identify-select.correct { border-color: #06d6a0; background: #edfff8; }
-  .identify-select.wrong { border-color: #f72585; background: #fff0f8; }
+  .identify-select.correct { border-color: var(--pres-simp); background: #ecfdf5; }
+  .identify-select.wrong { border-color: var(--going); background: #fef2f2; }
 
-  /* Complete */
+  /* ============ COMPLETE ============ */
   .complete-item { margin-bottom: 18px; }
-  .complete-item p { font-size: 0.92rem; margin-bottom: 8px; font-weight: 600; }
-  .complete-item .hint { font-size: 0.82rem; color: var(--muted); font-style: italic; }
+  .complete-item p { font-size: 0.92rem; margin-bottom: 6px; font-weight: 600; }
+  .complete-item .hint { font-size: 0.8rem; color: var(--muted); font-style: italic; margin-bottom: 6px; }
   .complete-textarea {
     width: 100%;
     padding: 10px 14px;
-    border: 2px solid #e63946;
+    border: 1.5px solid var(--border);
     border-radius: 10px;
     font-family: 'Nunito', sans-serif;
     font-size: 0.9rem;
     resize: vertical;
-    min-height: 60px;
+    min-height: 56px;
     outline: none;
     transition: border-color .2s;
   }
   .complete-textarea:focus { border-color: var(--will); }
-  .complete-textarea.correct { border-color: #06d6a0; background: #edfff8; }
-  .complete-textarea.wrong { border-color: #f72585; background: #fff0f8; }
+  .complete-textarea.correct { border-color: var(--pres-simp); background: #ecfdf5; }
+  .complete-textarea.wrong { border-color: var(--going); background: #fef2f2; }
 
-  /* Writing */
+  /* ============ WRITING ============ */
   .writing-prompt {
-    background: linear-gradient(135deg, #edfff8, #f0f4ff);
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
     border-radius: 12px;
-    padding: 20px 22px;
+    padding: 18px 20px;
     margin-bottom: 16px;
-    border: 1.5px solid #06d6a0;
   }
-  .writing-prompt h4 { font-family: 'Poppins', sans-serif; font-weight: 800; margin-bottom: 8px; color: #065f46; }
+  .writing-prompt h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #065f46;
+  }
   .writing-prompt ul { padding-left: 20px; font-size: 0.88rem; color: var(--muted); }
   .writing-textarea {
     width: 100%;
     padding: 14px 18px;
-    border: 2px solid #d1fae5;
+    border: 1.5px solid var(--border);
     border-radius: 12px;
     font-family: 'Nunito', sans-serif;
-    font-size: 0.95rem;
-    line-height: 1.8;
+    font-size: 0.93rem;
+    line-height: 1.75;
     resize: vertical;
     min-height: 140px;
     outline: none;
     transition: border-color .2s;
-    background: #fff;
+    background: var(--surface);
   }
-  .writing-textarea:focus { border-color: #6a994e; }
-  .word-counter { font-size: 0.8rem; color: var(--muted); text-align: right; margin-top: 6px; }
+  .writing-textarea:focus { border-color: var(--pres-simp); }
+  .word-counter { font-size: 0.78rem; color: var(--muted); text-align: right; margin-top: 6px; }
+  .checklist {
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: #f8faff;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .checklist h4 { font-size: 0.88rem; font-weight: 700; margin-bottom: 10px; }
+  .checklist-row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .checklist label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    cursor: pointer;
+  }
+  .checklist input[type=checkbox] { width: 16px; height: 16px; cursor: pointer; }
 
-  /* Buttons */
+  /* ============ BUTTONS ============ */
   .btn {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    padding: 12px 28px;
+    gap: 7px;
+    padding: 11px 22px;
     border: none;
-    border-radius: 12px;
+    border-radius: 10px;
     font-family: 'Nunito', sans-serif;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 800;
     cursor: pointer;
-    transition: all .2s;
+    transition: all .15s;
     text-decoration: none;
   }
   .btn-check {
-    background: linear-gradient(135deg, var(--will), var(--pres-cont));
+    background: var(--will);
     color: #fff;
-    box-shadow: 0 4px 16px rgba(67,97,238,0.3);
   }
-  .btn-check:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(67,97,238,0.4); }
+  .btn-check:hover { background: #2c4dd0; transform: translateY(-1px); box-shadow: 0 4px 14px rgba(59,91,219,0.3); }
   .btn-reset {
-    background: #f0f4ff;
-    color: var(--will);
-    border: 2px solid var(--will);
+    background: var(--surface);
+    color: var(--text);
+    border: 1.5px solid var(--border);
   }
-  .btn-reset:hover { background: #e8eaf6; }
+  .btn-reset:hover { border-color: var(--text); }
   .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 
-  /* Feedback & Score */
+  /* ============ FEEDBACK ============ */
   .feedback-box {
     display: none;
-    border-radius: 12px;
-    padding: 14px 18px;
+    border-radius: 10px;
+    padding: 13px 16px;
     margin-top: 16px;
     font-size: 0.9rem;
-    animation: fadeIn .4s;
+    animation: fadeIn .3s;
   }
-  .feedback-box.success { background: #edfff8; border: 2px solid #06d6a0; color: #065f46; }
-  .feedback-box.partial { background: #fffbea; border: 2px solid #ffd166; color: #92400e; }
-  .feedback-box.fail { background: #fff0f8; border: 2px solid #f72585; color: #831843; }
-  .score-display {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1.6rem;
-    font-weight: 800;
-    text-align: center;
-    margin-top: 8px;
-  }
-  .answer-reveal { margin-top: 12px; padding: 10px 14px; background: #fff; border-radius: 8px; font-size: 0.85rem; }
-  .answer-reveal strong { color: var(--will); }
+  .feedback-box.success { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+  .feedback-box.partial { background: #fffbeb; border: 1px solid #fde68a; color: #92400e; }
+  .feedback-box.fail { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
+  .answer-reveal { margin-top: 10px; padding: 10px 12px; background: #fff; border-radius: 8px; font-size: 0.83rem; }
 
-  /* Answer Key */
+  /* ============ ANSWER KEY GATE & CONTENT ============ */
+  .gate {
+    background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+    border-radius: var(--radius);
+    padding: 56px 32px;
+    text-align: center;
+    color: #fff;
+  }
+  .gate-icon { font-size: 3rem; margin-bottom: 14px; }
+  .gate h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #fbbf24;
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+  }
+  .gate > p { color: #9ca3af; font-size: 0.9rem; margin-bottom: 28px; max-width: 380px; margin-left: auto; margin-right: auto; }
+  .gate-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .pw-wrap { position: relative; }
+  .pw-input {
+    padding: 12px 44px 12px 18px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.06);
+    color: #fff;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    width: 230px;
+    outline: none;
+    transition: border-color .2s;
+  }
+  .pw-input::placeholder { color: rgba(255,255,255,0.4); }
+  .pw-input:focus { border-color: #fbbf24; }
+  .eye-btn {
+    position: absolute;
+    right: 12px; top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 1rem;
+    opacity: 0.6;
+    user-select: none;
+  }
+  .eye-btn:hover { opacity: 1; }
+  .unlock-btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    background: #fbbf24;
+    color: #1e1e2e;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .unlock-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(251,191,36,0.4); }
+  .error-msg {
+    color: #fca5a5;
+    font-size: 0.85rem;
+    font-weight: 700;
+    min-height: 22px;
+  }
+  .gate-hint { color: #6b7280; font-size: 0.75rem; margin-top: 16px; }
+
+  .unlock-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 10px;
+    padding: 11px 16px;
+    font-size: 0.87rem;
+    font-weight: 700;
+    color: #065f46;
+  }
+  .lock-btn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: 1.5px solid var(--going);
+    background: #fff;
+    color: var(--going);
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .lock-btn:hover { background: #fef2f2; }
+
   .answer-key {
-    background: linear-gradient(135deg, #1a1a2e, #2d2d5e);
+    background: #1e1e2e;
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 32px 28px;
+  }
+  .answer-key h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 24px;
+    color: #fbbf24;
+  }
+  .ak-section { margin-bottom: 24px; }
+  .ak-section:last-child { margin-bottom: 0; }
+  .ak-section h3 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #9ca3af;
+    margin-bottom: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+  }
+  .ak-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 7px;
+    font-size: 0.86rem;
+    align-items: flex-start;
+  }
+  .ak-item .q-num { color: #fbbf24; font-weight: 800; flex-shrink: 0; min-width: 40px; }
+  .ak-item .a-text { color: #d1d5db; }
+  .ak-item .a-answer { color: #34d399; font-weight: 700; }
+
+  /* ============ REFLECTION ============ */
+  .reflection-card {
+    background: linear-gradient(135deg, var(--pres-cont), var(--going));
     color: #fff;
     border-radius: var(--radius);
     padding: 36px 32px;
   }
-  .answer-key h2 { font-family: 'Poppins', sans-serif; font-size: 1.5rem; margin-bottom: 24px; color: var(--accent); }
-  .ak-section { margin-bottom: 24px; }
-  .ak-section h3 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: #9ca3af; margin-bottom: 12px; font-family: 'Poppins', sans-serif; }
-  .ak-item {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 8px;
-    font-size: 0.88rem;
-    align-items: flex-start;
+  .reflection-card h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
   }
-  .ak-item .q-num { color: var(--accent); font-weight: 800; flex-shrink: 0; }
-  .ak-item .a-text { color: #d1d5db; }
-  .ak-item .a-answer { color: #06d6a0; font-weight: 700; }
-
-  /* Reflection */
-  .reflection-card {
-    background: linear-gradient(135deg, #7209b7, #f72585);
-    color: #fff;
-    border-radius: var(--radius);
-    padding: 40px 36px;
-    text-align: center;
+  .reflection-card .lead {
+    opacity: 0.9;
+    margin-bottom: 18px;
+    font-size: 0.93rem;
+    line-height: 1.6;
   }
-  .reflection-card h2 { font-family: 'Poppins', sans-serif; font-size: 1.6rem; font-weight: 800; margin-bottom: 16px; }
-  .reflection-card p { opacity: 0.9; margin-bottom: 24px; font-size: 1rem; }
+  .reflection-card .question {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    padding: 14px 18px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 10px;
+    border-left: 3px solid #fbbf24;
+  }
   .reflection-textarea {
     width: 100%;
-    max-width: 700px;
-    padding: 16px 20px;
-    border-radius: 14px;
-    border: none;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255,255,255,0.25);
     font-family: 'Nunito', sans-serif;
-    font-size: 0.95rem;
-    min-height: 120px;
+    font-size: 0.93rem;
+    min-height: 130px;
     resize: vertical;
     outline: none;
-    background: rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.1);
     color: #fff;
-    border: 2px solid rgba(255,255,255,0.3);
-    backdrop-filter: blur(10px);
+    line-height: 1.6;
   }
-  .reflection-textarea::placeholder { color: rgba(255,255,255,0.6); }
-
-  /* Footer */
-  footer {
-    background: #1a1a2e;
-    color: #9ca3af;
-    text-align: center;
-    padding: 30px 20px;
-    font-size: 0.85rem;
+  .reflection-textarea::placeholder { color: rgba(255,255,255,0.55); }
+  .reflection-textarea:focus { border-color: #fbbf24; background: rgba(255,255,255,0.15); }
+  .btn-reflect {
+    margin-top: 14px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    border: 1.5px solid rgba(255,255,255,0.4);
   }
-  footer span { color: var(--accent); font-weight: 700; }
+  .btn-reflect:hover { background: rgba(255,255,255,0.3); }
 
-  /* Progress Bar */
-  .progress-section {
-    background: #fff;
+  /* ============ ABSTRACT NOUNS ============ */
+  .an-banner {
+    background: linear-gradient(135deg, #264653 0%, var(--an-secondary) 100%);
     border-radius: var(--radius);
-    padding: 24px 28px;
-    box-shadow: var(--shadow);
+    padding: 34px 30px;
+    color: #fff;
     margin-bottom: 28px;
   }
-  .progress-label { font-weight: 700; font-size: 0.88rem; margin-bottom: 8px; display: flex; justify-content: space-between; }
-  .progress-bar { background: #e8eaf6; border-radius: 50px; height: 14px; overflow: hidden; }
-  .progress-fill { height: 100%; border-radius: 50px; background: linear-gradient(135deg, var(--will), var(--going)); transition: width .6s cubic-bezier(.4,0,.2,1); }
-
-  /* Divider */
-  .divider { border: none; border-top: 2px dashed #e8eaf6; margin: 40px 0; }
-
-  /* Responsive */
-  @media (max-width: 768px) {
-    .ex-card { padding: 22px 18px; }
-    .answer-key { padding: 24px 20px; }
-    .reflection-card { padding: 28px 20px; }
+  .an-banner h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
   }
-  @media (max-width: 480px) {
-    .match-grid { grid-template-columns: 1fr; }
-    .btn { padding: 10px 20px; font-size: 0.88rem; }
-  }
+  .an-banner h2 span { color: var(--an-accent); }
+  .an-banner p { opacity: 0.88; font-size: 0.94rem; max-width: 560px; }
 
-  /* Tooltip */
-  [data-tip] { position: relative; cursor: help; border-bottom: 1px dotted var(--will); }
-  [data-tip]::after {
-    content: attr(data-tip);
+  .an-def-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  @media (max-width: 600px) { .an-def-grid { grid-template-columns: 1fr; } }
+  .an-def-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .an-def-card::before {
+    content: '';
     position: absolute;
-    bottom: 125%;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #1a1a2e;
-    color: #fff;
-    padding: 5px 10px;
-    border-radius: 6px;
-    font-size: 0.78rem;
-    white-space: nowrap;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity .2s;
-    z-index: 50;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--card-color);
   }
-  [data-tip]:hover::after { opacity: 1; }
+  .an-def-card.concrete { --card-color: var(--an-secondary); }
+  .an-def-card.abstract { --card-color: var(--an-primary); }
+  .an-def-card .an-card-badge {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: color-mix(in srgb, var(--card-color) 12%, white);
+    color: var(--card-color);
+    margin-bottom: 10px;
+  }
+  .an-def-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .an-def-card p { font-size: 0.86rem; color: var(--muted); line-height: 1.55; margin-bottom: 12px; }
+  .an-chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .an-chip {
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    background: color-mix(in srgb, var(--card-color) 10%, white);
+    color: var(--card-color);
+  }
 
-  /* highlight */
-  .hl-will { color: var(--will); font-weight: 800; }
-  .hl-going { color: var(--going); font-weight: 800; }
-  .hl-pc { color: var(--pres-cont); font-weight: 800; }
-  .hl-ps { color: var(--pres-simp); font-weight: 800; }
+  .an-nouns-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .an-noun-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 12px;
+    text-align: center;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .an-noun-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .an-noun-card .an-emoji { font-size: 1.6rem; margin-bottom: 4px; }
+  .an-noun-card .an-word {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    margin-bottom: 3px;
+  }
+  .an-noun-card .an-def { font-size: 0.7rem; color: var(--muted); line-height: 1.4; }
+
+  .an-sentence-list { list-style: none; margin-bottom: 30px; }
+  .an-sentence-list li {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--an-primary);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    font-size: 0.91rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .an-sentence-list li span.an-icon { font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
+  .an-sentence-list li strong { color: var(--an-primary); }
+
+  .an-resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .an-res-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform .15s, box-shadow .15s;
+    display: flex;
+    flex-direction: column;
+  }
+  .an-res-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .an-res-iframe-wrap { position: relative; padding-top: 56.25%; background: #f1f3f9; }
+  .an-res-iframe-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: none; }
+  .an-res-body { padding: 14px 16px; }
+  .an-res-body .an-res-tag {
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    color: var(--an-primary);
+    margin-bottom: 4px;
+  }
+  .an-res-body h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.94rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .an-res-body p { font-size: 0.82rem; color: var(--muted); margin-bottom: 10px; }
+  .an-ext-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background: var(--an-secondary);
+    color: #fff;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .15s;
+  }
+  .an-ext-link:hover { background: #095969; }
+
+  .an-blank {
+    border: none;
+    border-bottom: 2px solid var(--an-primary);
+    padding: 3px 9px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.94rem;
+    width: 130px;
+    background: transparent;
+    color: var(--text);
+    outline: none;
+    text-align: center;
+    transition: border-color .2s;
+  }
+  .an-blank:focus { border-bottom-color: #264653; }
+  .an-blank.correct { border-bottom-color: var(--pres-simp); background: #ecfdf5; border-radius: 5px 5px 0 0; }
+  .an-blank.wrong { border-bottom-color: var(--going); background: #fef2f2; border-radius: 5px 5px 0 0; }
+
+  .an-passage {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-bottom: 22px;
+    font-size: 0.92rem;
+    line-height: 1.8;
+  }
+  .an-passage h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: var(--an-primary);
+  }
+  .hl-an { color: var(--an-primary); font-weight: 700; }
+
+  /* AN section sub-tabs - same style as practice pills */
+  .an-section-nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 24px;
+    scrollbar-width: none;
+    border-bottom: 1px solid var(--border);
+  }
+  .an-section-nav::-webkit-scrollbar { display: none; }
+  .an-sec-pill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 8px 14px;
+    border-radius: 50px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.83rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all .15s;
+  }
+  .an-sec-pill:hover { color: var(--text); border-color: #c4c8d2; }
+  .an-sec-pill.active {
+    background: var(--an-primary);
+    color: #fff;
+    border-color: var(--an-primary);
+  }
+  .an-sub-panel { display: none; }
+  .an-sub-panel.active { display: block; animation: fadeIn .3s; }
+
+  .an-gate {
+    background: linear-gradient(135deg, #264653 0%, #1a3a4a 100%);
+    border-radius: var(--radius);
+    padding: 56px 32px;
+    text-align: center;
+  }
+  .an-gate-icon { font-size: 3rem; margin-bottom: 14px; }
+  .an-gate h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--an-accent);
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+  }
+  .an-gate > p {
+    color: #9ca3af;
+    font-size: 0.9rem;
+    margin-bottom: 28px;
+    max-width: 380px;
+    margin-left: auto; margin-right: auto;
+  }
+  .an-unlock-btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    background: var(--an-accent);
+    color: #1a3a4a;
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .an-unlock-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(240,140,0,0.4); }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  footer span { color: var(--will); font-weight: 700; }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 768px) {
+    .ex-card { padding: 24px 20px; }
+    .answer-key { padding: 24px 20px; }
+    .reflection-card { padding: 26px 22px; }
+    .an-banner { padding: 26px 22px; }
+    .gate, .an-gate { padding: 40px 22px; }
+    .section-head h2 { font-size: 1.4rem; }
+  }
 </style>
 </head>
 <body>
 
-<!-- ===== HEADER ===== -->
+<!-- ============ HEADER ============ -->
 <header>
-  <div class="header-badge">A2 English Level</div>
-  <h1>Future <span>Forms</span> in English</h1>
-  <p>Learn when and how to use <strong>will</strong>, <strong>be going to</strong>, <strong>present continuous</strong>, and <strong>present simple</strong> to talk about the future!</p>
-  <div class="header-pills">
-    <span class="pill">🔮 Will</span>
-    <span class="pill">📅 Be Going To</span>
-    <span class="pill">🗓️ Present Continuous</span>
-    <span class="pill">📋 Present Simple</span>
+  <div class="header-inner">
+    <div class="brand">
+      <h1>Future Forms in English</h1>
+      <p>Learn to talk about the future with confidence</p>
+    </div>
+    <span class="level-chip">A2 Level</span>
   </div>
 </header>
 
-<!-- ===== NAV ===== -->
-<nav>
-  <div class="nav-inner">
-    <a href="#grammar">📚 Grammar</a>
-    <a href="#table">📊 Table</a>
-    <a href="#videos">🎬 Videos</a>
-    <a href="#ex1">✅ MC Questions</a>
-    <a href="#ex2">✍️ Fill Blanks</a>
-    <a href="#ex3">🔗 Matching</a>
-    <a href="#ex4">📖 Reading</a>
-    <a href="#ex5">🔍 Mistakes</a>
-    <a href="#ex6">🏷️ Identify</a>
-    <a href="#ex7">✏️ Complete</a>
-    <a href="#ex8">💬 Writing</a>
-    <a href="#answers">🗝️ Answers</a>
-    <a href="#reflection">💭 Reflection</a>
+<!-- ============ TAB NAVIGATION ============ -->
+<nav class="tab-bar">
+  <div class="tab-bar-inner" id="tabBar">
+    <button class="tab-btn active" data-tab="grammar"><span class="ico">📚</span>Grammar</button>
+    <button class="tab-btn" data-tab="videos"><span class="ico">🎬</span>Videos</button>
+    <button class="tab-btn" data-tab="practice"><span class="ico">🏋️</span>Practice</button>
+    <button class="tab-btn" data-tab="answers"><span class="ico">🗝️</span>Answer Key</button>
+    <button class="tab-btn" data-tab="reflection"><span class="ico">💭</span>Reflection</button>
+    <button class="tab-btn" data-tab="abstract"><span class="ico">📝</span>Abstract Nouns</button>
   </div>
 </nav>
 
 <main>
 
-<!-- ===== GRAMMAR SECTION ===== -->
-<section id="grammar">
-  <h2 class="section-title">
-    <span class="icon" style="background:#e8eaf6; color:var(--will)">📚</span>
-    Understanding Future Forms
-  </h2>
+<!-- ============ TAB: GRAMMAR ============ -->
+<section class="tab-panel active" id="tab-grammar">
+  <div class="section-head">
+    <h2>Understanding Future Forms</h2>
+    <p>Four ways to talk about the future in English. Each has a specific use — learn when to choose each one.</p>
+  </div>
 
   <div class="forms-grid">
-
-    <!-- WILL -->
     <div class="form-card will">
-      <span class="badge">Form 1</span>
+      <span class="tag">Form 1</span>
       <h3>Will</h3>
-      <div class="use-box">
-        <strong>When to use it:</strong>
-        Predictions, spontaneous decisions, promises, and offers made at the moment of speaking.
-      </div>
+      <p class="use-note">Predictions, spontaneous decisions, promises, and offers made at the moment of speaking.</p>
       <div class="structure">Subject + will + base verb</div>
       <ul class="examples">
         <li>I <strong>will help</strong> you with your homework.</li>
@@ -760,21 +1193,17 @@
         <li>I think robots <strong>will do</strong> many jobs.</li>
       </ul>
       <div class="use-tags">
-        <span class="use-tag">🔮 Predictions</span>
-        <span class="use-tag">⚡ Spontaneous decisions</span>
-        <span class="use-tag">🤝 Promises</span>
-        <span class="use-tag">🙋 Offers</span>
+        <span class="use-tag">Predictions</span>
+        <span class="use-tag">Spontaneous</span>
+        <span class="use-tag">Promises</span>
+        <span class="use-tag">Offers</span>
       </div>
     </div>
 
-    <!-- BE GOING TO -->
     <div class="form-card going">
-      <span class="badge">Form 2</span>
+      <span class="tag">Form 2</span>
       <h3>Be Going To</h3>
-      <div class="use-box">
-        <strong>When to use it:</strong>
-        Plans and intentions decided before speaking, and predictions based on evidence you can see now.
-      </div>
+      <p class="use-note">Plans and intentions decided before speaking, and predictions based on evidence you can see now.</p>
       <div class="structure">Subject + am/is/are + going to + base verb</div>
       <ul class="examples">
         <li>I <strong>am going to study</strong> medicine.</li>
@@ -783,20 +1212,16 @@
         <li>She <strong>is going to buy</strong> a new phone.</li>
       </ul>
       <div class="use-tags">
-        <span class="use-tag">📌 Prior plans</span>
-        <span class="use-tag">👀 Evidence-based predictions</span>
-        <span class="use-tag">🎯 Intentions</span>
+        <span class="use-tag">Prior plans</span>
+        <span class="use-tag">Evidence</span>
+        <span class="use-tag">Intentions</span>
       </div>
     </div>
 
-    <!-- PRESENT CONTINUOUS -->
     <div class="form-card pres-cont">
-      <span class="badge">Form 3</span>
+      <span class="tag">Form 3</span>
       <h3>Present Continuous</h3>
-      <div class="use-box">
-        <strong>When to use it:</strong>
-        Fixed future arrangements — things already planned and organized with other people, like appointments or bookings.
-      </div>
+      <p class="use-note">Fixed future arrangements — things already planned and organized with other people, like appointments or bookings.</p>
       <div class="structure">Subject + am/is/are + verb-ing</div>
       <ul class="examples">
         <li>I <strong>am meeting</strong> my doctor at 3 pm.</li>
@@ -805,20 +1230,16 @@
         <li>They <strong>are playing</strong> football tomorrow.</li>
       </ul>
       <div class="use-tags">
-        <span class="use-tag">🗓️ Arrangements</span>
-        <span class="use-tag">📅 Booked events</span>
-        <span class="use-tag">👥 Plans with others</span>
+        <span class="use-tag">Arrangements</span>
+        <span class="use-tag">Bookings</span>
+        <span class="use-tag">With others</span>
       </div>
     </div>
 
-    <!-- PRESENT SIMPLE -->
     <div class="form-card pres-simp">
-      <span class="badge">Form 4</span>
+      <span class="tag">Form 4</span>
       <h3>Present Simple</h3>
-      <div class="use-box">
-        <strong>When to use it:</strong>
-        Official timetables, schedules, and fixed future events that don't change (transport, cinema, school schedules).
-      </div>
+      <p class="use-note">Official timetables, schedules, and fixed future events that don't change (transport, cinema, school).</p>
       <div class="structure">Subject + base verb (s/es for he/she/it)</div>
       <ul class="examples">
         <li>The train <strong>leaves</strong> at 8:15 am.</li>
@@ -827,104 +1248,109 @@
         <li>The flight <strong>departs</strong> at 6:30 am.</li>
       </ul>
       <div class="use-tags">
-        <span class="use-tag">🚌 Timetables</span>
-        <span class="use-tag">📋 Official schedules</span>
-        <span class="use-tag">🎭 Fixed programs</span>
+        <span class="use-tag">Timetables</span>
+        <span class="use-tag">Schedules</span>
+        <span class="use-tag">Fixed events</span>
       </div>
     </div>
-
   </div>
-</section>
 
-<!-- ===== COMPARISON TABLE ===== -->
-<section id="table">
-  <h2 class="section-title">
-    <span class="icon" style="background:#fff0f8; color:var(--going)">📊</span>
-    Comparison Table
-  </h2>
+  <div class="section-head">
+    <h2 style="font-size:1.3rem;">Quick Comparison</h2>
+    <p>All four forms side by side, with signal words to help you choose.</p>
+  </div>
+
   <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Form</th>
-          <th>Main Use</th>
-          <th>Structure</th>
-          <th>Signal Words</th>
-          <th>Example</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><span class="form-label fl-will">Will</span></td>
-          <td>Predictions, promises, offers, spontaneous decisions</td>
-          <td><span class="code-inline">will + base verb</span></td>
-          <td>probably, I think, I believe, I'm sure</td>
-          <td>"I <em>will call</em> you tonight."</td>
-        </tr>
-        <tr>
-          <td><span class="form-label fl-going">Be Going To</span></td>
-          <td>Planned intentions, evidence-based predictions</td>
-          <td><span class="code-inline">am/is/are + going to + base verb</span></td>
-          <td>tonight, next week, soon, this summer</td>
-          <td>"She <em>is going to study</em> tonight."</td>
-        </tr>
-        <tr>
-          <td><span class="form-label fl-pc">Present Continuous</span></td>
-          <td>Fixed arrangements with others (booked/confirmed)</td>
-          <td><span class="code-inline">am/is/are + verb-ing</span></td>
-          <td>tomorrow, this weekend, next Monday, at 5 pm</td>
-          <td>"I <em>am meeting</em> Sara tomorrow."</td>
-        </tr>
-        <tr>
-          <td><span class="form-label fl-ps">Present Simple</span></td>
-          <td>Official timetables and fixed schedules</td>
-          <td><span class="code-inline">base verb (+ s/es)</span></td>
-          <td>at [time], on [date], in [month/year]</td>
-          <td>"The bus <em>arrives</em> at 9 am."</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Form</th>
+            <th>Main Use</th>
+            <th>Structure</th>
+            <th>Signal Words</th>
+            <th>Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="form-label fl-will">Will</span></td>
+            <td>Predictions, promises, offers, spontaneous decisions</td>
+            <td><span class="code-inline">will + base</span></td>
+            <td>probably, I think, I'm sure</td>
+            <td>"I <em>will call</em> you tonight."</td>
+          </tr>
+          <tr>
+            <td><span class="form-label fl-going">Be Going To</span></td>
+            <td>Planned intentions, evidence-based predictions</td>
+            <td><span class="code-inline">am/is/are + going to + base</span></td>
+            <td>tonight, next week, soon</td>
+            <td>"She <em>is going to study</em>."</td>
+          </tr>
+          <tr>
+            <td><span class="form-label fl-pc">Present Continuous</span></td>
+            <td>Fixed arrangements with others</td>
+            <td><span class="code-inline">am/is/are + verb-ing</span></td>
+            <td>tomorrow, this weekend, at 5 pm</td>
+            <td>"I <em>am meeting</em> Sara."</td>
+          </tr>
+          <tr>
+            <td><span class="form-label fl-ps">Present Simple</span></td>
+            <td>Official timetables and schedules</td>
+            <td><span class="code-inline">base verb (+ s/es)</span></td>
+            <td>at [time], on [date]</td>
+            <td>"The bus <em>arrives</em> at 9 am."</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
-<!-- ===== VIDEOS ===== -->
-<section id="videos">
-  <h2 class="section-title">
-    <span class="icon" style="background:#edfff8; color:var(--pres-simp)">🎬</span>
-    Watch &amp; Learn
-  </h2>
+<!-- ============ TAB: VIDEOS ============ -->
+<section class="tab-panel" id="tab-videos">
+  <div class="section-head">
+    <h2>Watch &amp; Learn</h2>
+    <p>Two clear video explanations of the future forms. Watch, pause, and repeat as needed.</p>
+  </div>
   <div class="videos-grid">
     <div class="video-card">
       <iframe src="https://www.youtube.com/embed/qAiZ2YdjaeQ" allowfullscreen loading="lazy" title="Future Forms Video 1"></iframe>
       <div class="video-info">
-        <h4>🎓 Future Tenses Explained</h4>
-        <p>A clear explanation of all future forms with examples. Great for A2 level learners!</p>
+        <h4>Future Tenses Explained</h4>
+        <p>A clear explanation of all future forms with examples. Great for A2 level learners.</p>
       </div>
     </div>
     <div class="video-card">
       <iframe src="https://www.youtube.com/embed/RLTUzhg2Xj4" allowfullscreen loading="lazy" title="Future Forms Video 2"></iframe>
       <div class="video-info">
-        <h4>📝 Will vs. Going To vs. Present Continuous</h4>
+        <h4>Will vs. Going To vs. Present Continuous</h4>
         <p>Learn the differences between the most confusing future forms step by step.</p>
       </div>
     </div>
   </div>
 </section>
 
-<hr class="divider">
-
-<!-- ===== EXERCISES HEADER ===== -->
-<div style="text-align:center; margin-bottom:36px;">
-  <div class="section-title" style="justify-content:center;">
-    <span class="icon" style="background:#fff0f8; color:var(--going)">🏋️</span>
-    Practice Exercises
+<!-- ============ TAB: PRACTICE ============ -->
+<section class="tab-panel" id="tab-practice">
+  <div class="section-head">
+    <h2>Practice Exercises</h2>
+    <p>Eight exercises to master the future forms. Switch between them using the buttons below.</p>
   </div>
-  <p style="color:var(--muted); max-width:600px; margin:0 auto;">Complete all 8 exercises below. Check your answers after each one and see your score!</p>
-</div>
 
-<!-- ===== EXERCISE 1: MULTIPLE CHOICE ===== -->
-<section id="ex1">
-  <div class="ex-card ex-mc">
+  <div class="practice-toolbar" id="practiceNav">
+    <button class="ex-pill active" data-ex="1"><span class="num">1</span> Multiple Choice</button>
+    <button class="ex-pill" data-ex="2"><span class="num">2</span> Fill Blanks</button>
+    <button class="ex-pill" data-ex="3"><span class="num">3</span> Matching</button>
+    <button class="ex-pill" data-ex="4"><span class="num">4</span> Reading</button>
+    <button class="ex-pill" data-ex="5"><span class="num">5</span> Mistakes</button>
+    <button class="ex-pill" data-ex="6"><span class="num">6</span> Identify</button>
+    <button class="ex-pill" data-ex="7"><span class="num">7</span> Complete</button>
+    <button class="ex-pill" data-ex="8"><span class="num">8</span> Writing</button>
+  </div>
+
+  <!-- EX 1: Multiple Choice -->
+  <div class="ex-card ex-panel active" data-panel="1" style="--ex-c1: var(--will); --ex-c2: var(--pres-cont);">
     <div class="ex-header">
       <div class="ex-num">1</div>
       <div>
@@ -932,15 +1358,10 @@
         <div class="ex-type-tag">Choose the best future form</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Read each sentence and choose the correct future form (A, B, or C).
-    </div>
-    <div class="example-box">
-      <strong>Example:</strong> "Look at those black clouds! It _____ rain." → ✅ B) is going to (evidence-based prediction)
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Read each sentence and choose the correct future form (A, B, or C).</div>
+    <div class="example-box"><strong>Example:</strong> "Look at those black clouds! It _____ rain." → ✓ B) is going to (evidence-based prediction)</div>
 
     <div id="mc-questions">
-      <!-- Q1 -->
       <div class="mc-question" data-correct="b">
         <p>1. The phone is ringing. Don't worry, I _____ answer it.</p>
         <div class="mc-options">
@@ -949,7 +1370,6 @@
           <label class="mc-opt"><input type="radio" name="mc1" value="c"> C) am answering</label>
         </div>
       </div>
-      <!-- Q2 -->
       <div class="mc-question" data-correct="c">
         <p>2. I have decided. Next year I _____ learn how to play the guitar.</p>
         <div class="mc-options">
@@ -958,7 +1378,6 @@
           <label class="mc-opt"><input type="radio" name="mc2" value="c"> C) am going to learn</label>
         </div>
       </div>
-      <!-- Q3 -->
       <div class="mc-question" data-correct="b">
         <p>3. The concert _____ at 8 pm. We can't be late!</p>
         <div class="mc-options">
@@ -967,7 +1386,6 @@
           <label class="mc-opt"><input type="radio" name="mc3" value="c"> C) will start</label>
         </div>
       </div>
-      <!-- Q4 -->
       <div class="mc-question" data-correct="a">
         <p>4. I _____ my cousin at the mall this Saturday. She already bought the tickets.</p>
         <div class="mc-options">
@@ -976,7 +1394,6 @@
           <label class="mc-opt"><input type="radio" name="mc4" value="c"> C) meet</label>
         </div>
       </div>
-      <!-- Q5 -->
       <div class="mc-question" data-correct="b">
         <p>5. I think electric cars _____ replace petrol cars in the future.</p>
         <div class="mc-options">
@@ -985,7 +1402,6 @@
           <label class="mc-opt"><input type="radio" name="mc5" value="c"> C) are replacing</label>
         </div>
       </div>
-      <!-- Q6 -->
       <div class="mc-question" data-correct="c">
         <p>6. The school bus _____ at 7:45 every morning. Don't miss it!</p>
         <div class="mc-options">
@@ -997,16 +1413,14 @@
     </div>
 
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkMC()">✅ Check Answers</button>
-      <button class="btn btn-reset" onclick="resetMC()">🔄 Reset</button>
+      <button class="btn btn-check" onclick="checkMC()">Check Answers</button>
+      <button class="btn btn-reset" onclick="resetMC()">Reset</button>
     </div>
     <div class="feedback-box" id="mc-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 2: FILL IN THE BLANKS ===== -->
-<section id="ex2">
-  <div class="ex-card ex-fill">
+  <!-- EX 2: Fill in the Blanks -->
+  <div class="ex-card ex-panel" data-panel="2" style="--ex-c1: var(--going); --ex-c2: #f4a261;">
     <div class="ex-header">
       <div class="ex-num">2</div>
       <div>
@@ -1014,65 +1428,43 @@
         <div class="ex-type-tag">Use the correct future form of the verb</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Fill in each blank with the correct future form. Use the verb in parentheses.
-    </div>
-    <div class="example-box">
-      <strong>Example:</strong> The train _____ (leave) at 9 am. → <strong>leaves</strong> (Present Simple – timetable)
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Fill each blank with the correct future form. Use the verb in parentheses.</div>
+    <div class="example-box"><strong>Example:</strong> The train _____ (leave) at 9 am. → <strong>leaves</strong> (Present Simple – timetable)</div>
 
-    <div class="fill-sentence">
-      <span>1. I can't talk right now, but I</span>
-      <input class="blank-input" id="fill1" placeholder="call" data-answer="will call" data-accept="will call">
-      <span>you later. (call – spontaneous promise)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>2. Sarah has already booked the restaurant. We</span>
-      <input class="blank-input" id="fill2" placeholder="have dinner" data-answer="are having dinner" data-accept="are having dinner">
-      <span>there on Friday. (have dinner – arrangement)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>3. My brother has saved money for months. He</span>
-      <input class="blank-input" id="fill3" placeholder="buy" data-answer="is going to buy" data-accept="is going to buy">
-      <span>a new laptop. (buy – prior plan)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>4. The history class</span>
-      <input class="blank-input" id="fill4" placeholder="start" data-answer="starts" data-accept="starts">
-      <span>at 10:00 am on Mondays. (start – schedule)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>5. Look! That boy is running fast towards the car. He</span>
-      <input class="blank-input" id="fill5" placeholder="hit" data-answer="is going to hit" data-accept="is going to hit">
-      <span>it! (hit – evidence-based prediction)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>6. I think the weather</span>
-      <input class="blank-input" id="fill6" placeholder="be" data-answer="will be" data-accept="will be">
-      <span>nice this weekend. (be – prediction)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>7. I already have my tickets. I</span>
-      <input class="blank-input" id="fill7" placeholder="fly" data-answer="am flying" data-accept="am flying">
-      <span>to Bogotá next Tuesday. (fly – arrangement)</span>
-    </div>
-    <div class="fill-sentence">
-      <span>8. The festival</span>
-      <input class="blank-input" id="fill8" placeholder="open" data-answer="opens" data-accept="opens">
-      <span>on December 15th every year. (open – fixed event)</span>
-    </div>
+    <div class="fill-sentence"><span>1. I can't talk right now, but I</span>
+      <input class="blank-input" id="fill1" placeholder="call" data-answer="will call">
+      <span>you later. (call – spontaneous promise)</span></div>
+    <div class="fill-sentence"><span>2. Sarah has already booked the restaurant. We</span>
+      <input class="blank-input" id="fill2" placeholder="have dinner" data-answer="are having dinner">
+      <span>there on Friday. (have dinner – arrangement)</span></div>
+    <div class="fill-sentence"><span>3. My brother has saved money for months. He</span>
+      <input class="blank-input" id="fill3" placeholder="buy" data-answer="is going to buy">
+      <span>a new laptop. (buy – prior plan)</span></div>
+    <div class="fill-sentence"><span>4. The history class</span>
+      <input class="blank-input" id="fill4" placeholder="start" data-answer="starts">
+      <span>at 10:00 am on Mondays. (start – schedule)</span></div>
+    <div class="fill-sentence"><span>5. Look! That boy is running fast towards the car. He</span>
+      <input class="blank-input" id="fill5" placeholder="hit" data-answer="is going to hit">
+      <span>it! (hit – evidence-based prediction)</span></div>
+    <div class="fill-sentence"><span>6. I think the weather</span>
+      <input class="blank-input" id="fill6" placeholder="be" data-answer="will be">
+      <span>nice this weekend. (be – prediction)</span></div>
+    <div class="fill-sentence"><span>7. I already have my tickets. I</span>
+      <input class="blank-input" id="fill7" placeholder="fly" data-answer="am flying">
+      <span>to Bogotá next Tuesday. (fly – arrangement)</span></div>
+    <div class="fill-sentence"><span>8. The festival</span>
+      <input class="blank-input" id="fill8" placeholder="open" data-answer="opens">
+      <span>on December 15th every year. (open – fixed event)</span></div>
 
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkFill()">✅ Check Answers</button>
-      <button class="btn btn-reset" onclick="resetFill()">🔄 Reset</button>
+      <button class="btn btn-check" onclick="checkFill()">Check Answers</button>
+      <button class="btn btn-reset" onclick="resetFill()">Reset</button>
     </div>
     <div class="feedback-box" id="fill-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 3: MATCHING ===== -->
-<section id="ex3">
-  <div class="ex-card ex-match">
+  <!-- EX 3: Matching -->
+  <div class="ex-card ex-panel" data-panel="3" style="--ex-c1: var(--pres-cont); --ex-c2: var(--going);">
     <div class="ex-header">
       <div class="ex-num">3</div>
       <div>
@@ -1080,12 +1472,9 @@
         <div class="ex-type-tag">Match each sentence with its future form</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Click on a sentence on the LEFT, then click the matching future form on the RIGHT. Try to match all 6 pairs!
-    </div>
-    <div class="example-box">
-      <strong>Example:</strong> "The bus departs at 6 am." → <strong>Present Simple</strong> (official timetable)
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Click a sentence on the LEFT, then click the matching future form on the RIGHT.</div>
+    <div class="example-box"><strong>Example:</strong> "The bus departs at 6 am." → <strong>Present Simple</strong></div>
+
     <div class="match-grid">
       <div class="match-col" id="match-left">
         <div class="match-item match-left" data-id="1" onclick="selectMatch('left',1)">🎓 "I've decided — I'm going to study harder this term."</div>
@@ -1096,24 +1485,23 @@
         <div class="match-item match-left" data-id="6" onclick="selectMatch('left',6)">🏖️ "My family is going on holiday in August."</div>
       </div>
       <div class="match-col" id="match-right">
-        <div class="match-item match-right" data-id="A" onclick="selectMatch('right','A')">🔵 Be Going To (prior plan)</div>
-        <div class="match-item match-right" data-id="B" onclick="selectMatch('right','B')">🟢 Present Simple (timetable)</div>
-        <div class="match-item match-right" data-id="C" onclick="selectMatch('right','C')">🟡 Will (spontaneous offer)</div>
-        <div class="match-item match-right" data-id="D" onclick="selectMatch('right','D')">🟣 Present Continuous (arrangement)</div>
-        <div class="match-item match-right" data-id="E" onclick="selectMatch('right','E')">🔴 Will (prediction)</div>
-        <div class="match-item match-right" data-id="F" onclick="selectMatch('right','F')">🟠 Present Continuous (arrangement)</div>
+        <div class="match-item" data-id="A" onclick="selectMatch('right','A')">Be Going To (prior plan)</div>
+        <div class="match-item" data-id="B" onclick="selectMatch('right','B')">Present Simple (timetable)</div>
+        <div class="match-item" data-id="C" onclick="selectMatch('right','C')">Will (spontaneous offer)</div>
+        <div class="match-item" data-id="D" onclick="selectMatch('right','D')">Present Continuous (arrangement)</div>
+        <div class="match-item" data-id="E" onclick="selectMatch('right','E')">Will (prediction)</div>
+        <div class="match-item" data-id="F" onclick="selectMatch('right','F')">Present Continuous (arrangement)</div>
       </div>
     </div>
+
     <div class="btn-row">
-      <button class="btn btn-reset" onclick="resetMatch()">🔄 Reset Matching</button>
+      <button class="btn btn-reset" onclick="resetMatch()">Reset Matching</button>
     </div>
     <div class="feedback-box" id="match-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 4: READING COMPREHENSION ===== -->
-<section id="ex4">
-  <div class="ex-card ex-read">
+  <!-- EX 4: Reading -->
+  <div class="ex-card ex-panel" data-panel="4" style="--ex-c1: var(--pres-simp); --ex-c2: var(--will);">
     <div class="ex-header">
       <div class="ex-num">4</div>
       <div>
@@ -1121,13 +1509,13 @@
         <div class="ex-type-tag">Read and answer questions about future forms</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Read the text and choose the best answer for each question.
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Read the text and choose the best answer for each question.</div>
+
     <div class="reading-passage">
-      <h4>📝 Tom's Weekend Plans</h4>
+      <h4>Tom's Weekend Plans</h4>
       <p>Tom has a very busy weekend ahead. On Saturday morning, his school <span class="hl-ps">starts</span> a football tournament at 9:00 am, so he can't sleep in. He <span class="hl-pc">is meeting</span> his teammates at the school gate at 8:30. After the tournament, Tom and his family <span class="hl-going">are going to visit</span> his grandmother — they planned this trip two weeks ago. Tom thinks they <span class="hl-will">will probably eat</span> her famous chicken soup. On Sunday, Tom has no fixed plans, but he's worried about his maths exam on Monday. "I <span class="hl-going">am going to study</span> all afternoon," he says. His friend Juan calls and says: "Don't worry! I <span class="hl-will">'ll help</span> you if you get stuck on any problems."</p>
     </div>
+
     <div id="read-questions">
       <div class="mc-question" data-correct="a">
         <p>1. Why does Tom use Present Simple when talking about the football tournament?</p>
@@ -1162,17 +1550,16 @@
         </div>
       </div>
     </div>
+
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkRead()">✅ Check Answers</button>
-      <button class="btn btn-reset" onclick="resetRead()">🔄 Reset</button>
+      <button class="btn btn-check" onclick="checkRead()">Check Answers</button>
+      <button class="btn btn-reset" onclick="resetRead()">Reset</button>
     </div>
     <div class="feedback-box" id="read-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 5: CORRECT THE MISTAKES ===== -->
-<section id="ex5">
-  <div class="ex-card ex-correct">
+  <!-- EX 5: Mistakes -->
+  <div class="ex-card ex-panel" data-panel="5" style="--ex-c1: #f59e0b; --ex-c2: var(--going);">
     <div class="ex-header">
       <div class="ex-num">5</div>
       <div>
@@ -1180,45 +1567,39 @@
         <div class="ex-type-tag">Find and fix the wrong future form</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Each sentence has one mistake. Write the <strong>correct full sentence</strong> or just the <strong>corrected part</strong> in the box.
-    </div>
-    <div class="example-box">
-      <strong>Example (wrong):</strong> "The movie will start at 9 pm." (timetable) → ✅ <strong>Correct:</strong> "The movie <em>starts</em> at 9 pm."
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Each sentence has one mistake. Write the corrected version in the box.</div>
+    <div class="example-box"><strong>Example (wrong):</strong> "The movie will start at 9 pm." (timetable) → ✓ "The movie <em>starts</em> at 9 pm."</div>
 
     <div class="mistake-item">
-      <div class="mistake-sentence">1. Don't worry, I am going to answer the door. <span style="font-size:0.8rem;color:var(--muted)">(it just rang – spontaneous decision)</span></div>
-      <div>Write the correct sentence: <input class="correction-input" id="cor1" placeholder="I will answer..." data-answer="i will answer the door" data-hint="will answer"></div>
+      <div class="mistake-sentence">1. Don't worry, I am going to answer the door. <span style="font-size:0.78rem; color:var(--muted)">(it just rang – spontaneous)</span></div>
+      <div>Correct: <input class="correction-input" id="cor1" placeholder="I will answer..." data-answer="i will answer the door" data-hint="will answer"></div>
     </div>
     <div class="mistake-item">
-      <div class="mistake-sentence">2. Look! She is going to drop that glass! <span style="font-size:0.8rem;color:var(--muted)">(we can see it happening – evidence)</span></div>
-      <div>This one is actually CORRECT! Write: <input class="correction-input" id="cor2" placeholder="Correct!" data-answer="correct" data-hint="This is CORRECT!"></div>
+      <div class="mistake-sentence">2. Look! She is going to drop that glass! <span style="font-size:0.78rem; color:var(--muted)">(we can see it – evidence)</span></div>
+      <div>This one is CORRECT! Type: <input class="correction-input" id="cor2" placeholder="Correct!" data-answer="correct" data-hint="This is CORRECT!"></div>
     </div>
     <div class="mistake-item">
-      <div class="mistake-sentence">3. We will have a meeting with the principal tomorrow at 2 pm. We already confirmed it. <span style="font-size:0.8rem;color:var(--muted)">(arrangement)</span></div>
-      <div>Write the correct sentence: <input class="correction-input" id="cor3" placeholder="We are having..." data-answer="we are having a meeting" data-hint="are having"></div>
+      <div class="mistake-sentence">3. We will have a meeting with the principal tomorrow at 2 pm. We already confirmed it.</div>
+      <div>Correct: <input class="correction-input" id="cor3" placeholder="We are having..." data-answer="we are having a meeting" data-hint="are having"></div>
     </div>
     <div class="mistake-item">
-      <div class="mistake-sentence">4. The school is starting at 7 am every day. <span style="font-size:0.8rem;color:var(--muted)">(official schedule)</span></div>
-      <div>Write the correct sentence: <input class="correction-input" id="cor4" placeholder="The school starts..." data-answer="the school starts at 7 am" data-hint="starts"></div>
+      <div class="mistake-sentence">4. The school is starting at 7 am every day. <span style="font-size:0.78rem; color:var(--muted)">(official schedule)</span></div>
+      <div>Correct: <input class="correction-input" id="cor4" placeholder="The school starts..." data-answer="the school starts at 7 am" data-hint="starts"></div>
     </div>
     <div class="mistake-item">
-      <div class="mistake-sentence">5. I am going to call you right now! I just need to talk to someone. <span style="font-size:0.8rem;color:var(--muted)">(spontaneous decision)</span></div>
-      <div>Write the correct sentence: <input class="correction-input" id="cor5" placeholder="I will call..." data-answer="i will call you" data-hint="will call"></div>
+      <div class="mistake-sentence">5. I am going to call you right now! I just need to talk to someone. <span style="font-size:0.78rem; color:var(--muted)">(spontaneous)</span></div>
+      <div>Correct: <input class="correction-input" id="cor5" placeholder="I will call..." data-answer="i will call you" data-hint="will call"></div>
     </div>
 
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkCorrections()">✅ Check Answers</button>
-      <button class="btn btn-reset" onclick="resetCorrections()">🔄 Reset</button>
+      <button class="btn btn-check" onclick="checkCorrections()">Check Answers</button>
+      <button class="btn btn-reset" onclick="resetCorrections()">Reset</button>
     </div>
     <div class="feedback-box" id="cor-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 6: IDENTIFY ===== -->
-<section id="ex6">
-  <div class="ex-card ex-identify">
+  <!-- EX 6: Identify -->
+  <div class="ex-card ex-panel" data-panel="6" style="--ex-c1: #14b8a6; --ex-c2: var(--pres-simp);">
     <div class="ex-header">
       <div class="ex-num">6</div>
       <div>
@@ -1226,85 +1607,67 @@
         <div class="ex-type-tag">Name the future form used in each sentence</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Read each sentence and select the future form being used from the dropdown menu.
-    </div>
-    <div class="example-box">
-      <strong>Example:</strong> "She is going to travel to Medellín." → <strong>Be Going To</strong>
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Read each sentence and choose the future form from the dropdown.</div>
+    <div class="example-box"><strong>Example:</strong> "She is going to travel to Medellín." → <strong>Be Going To</strong></div>
 
     <div class="identify-item">
       <div class="identify-sentence">1. "The English class finishes at 3 pm on Fridays."</div>
       <select class="identify-select" id="id1" data-answer="present simple">
-        <option value="">– Select –</option>
-        <option value="will">Will</option>
-        <option value="be going to">Be Going To</option>
-        <option value="present continuous">Present Continuous</option>
+        <option value="">– Select –</option><option value="will">Will</option>
+        <option value="be going to">Be Going To</option><option value="present continuous">Present Continuous</option>
         <option value="present simple">Present Simple</option>
       </select>
     </div>
     <div class="identify-item">
       <div class="identify-sentence">2. "I'm visiting my aunt this Sunday — she bought the food already."</div>
       <select class="identify-select" id="id2" data-answer="present continuous">
-        <option value="">– Select –</option>
-        <option value="will">Will</option>
-        <option value="be going to">Be Going To</option>
-        <option value="present continuous">Present Continuous</option>
+        <option value="">– Select –</option><option value="will">Will</option>
+        <option value="be going to">Be Going To</option><option value="present continuous">Present Continuous</option>
         <option value="present simple">Present Simple</option>
       </select>
     </div>
     <div class="identify-item">
       <div class="identify-sentence">3. "They probably won't like the new teacher."</div>
       <select class="identify-select" id="id3" data-answer="will">
-        <option value="">– Select –</option>
-        <option value="will">Will</option>
-        <option value="be going to">Be Going To</option>
-        <option value="present continuous">Present Continuous</option>
+        <option value="">– Select –</option><option value="will">Will</option>
+        <option value="be going to">Be Going To</option><option value="present continuous">Present Continuous</option>
         <option value="present simple">Present Simple</option>
       </select>
     </div>
     <div class="identify-item">
       <div class="identify-sentence">4. "We're going to plant a garden this spring — we already bought the seeds."</div>
       <select class="identify-select" id="id4" data-answer="be going to">
-        <option value="">– Select –</option>
-        <option value="will">Will</option>
-        <option value="be going to">Be Going To</option>
-        <option value="present continuous">Present Continuous</option>
+        <option value="">– Select –</option><option value="will">Will</option>
+        <option value="be going to">Be Going To</option><option value="present continuous">Present Continuous</option>
         <option value="present simple">Present Simple</option>
       </select>
     </div>
     <div class="identify-item">
       <div class="identify-sentence">5. "The festival opens on November 10th."</div>
       <select class="identify-select" id="id5" data-answer="present simple">
-        <option value="">– Select –</option>
-        <option value="will">Will</option>
-        <option value="be going to">Be Going To</option>
-        <option value="present continuous">Present Continuous</option>
+        <option value="">– Select –</option><option value="will">Will</option>
+        <option value="be going to">Be Going To</option><option value="present continuous">Present Continuous</option>
         <option value="present simple">Present Simple</option>
       </select>
     </div>
     <div class="identify-item">
       <div class="identify-sentence">6. "I'm presenting my project to the class tomorrow at 11 am."</div>
       <select class="identify-select" id="id6" data-answer="present continuous">
-        <option value="">– Select –</option>
-        <option value="will">Will</option>
-        <option value="be going to">Be Going To</option>
-        <option value="present continuous">Present Continuous</option>
+        <option value="">– Select –</option><option value="will">Will</option>
+        <option value="be going to">Be Going To</option><option value="present continuous">Present Continuous</option>
         <option value="present simple">Present Simple</option>
       </select>
     </div>
 
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkIdentify()">✅ Check Answers</button>
-      <button class="btn btn-reset" onclick="resetIdentify()">🔄 Reset</button>
+      <button class="btn btn-check" onclick="checkIdentify()">Check Answers</button>
+      <button class="btn btn-reset" onclick="resetIdentify()">Reset</button>
     </div>
     <div class="feedback-box" id="id-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 7: COMPLETE THE SENTENCES ===== -->
-<section id="ex7">
-  <div class="ex-card ex-complete">
+  <!-- EX 7: Complete -->
+  <div class="ex-card ex-panel" data-panel="7" style="--ex-c1: var(--going); --ex-c2: var(--pres-cont);">
     <div class="ex-header">
       <div class="ex-num">7</div>
       <div>
@@ -1312,49 +1675,43 @@
         <div class="ex-type-tag">Write a logical ending using the correct future form</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Complete each sentence with a meaningful ending. Use the future form indicated in the hint.
-    </div>
-    <div class="example-box">
-      <strong>Example:</strong> "I think the exam _____ (will – prediction)." → <em>"I think the exam will be difficult but fair."</em>
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Complete each sentence with a meaningful ending using the form indicated.</div>
+    <div class="example-box"><strong>Example:</strong> "I think the exam _____ (will)." → "I think the exam will be difficult but fair."</div>
 
     <div class="complete-item">
-      <p>1. This weekend I <span style="color:var(--pres-cont); font-weight:800">[am + verb-ing]</span> because I already planned it with my friend.</p>
-      <div class="hint">💡 Use present continuous (arrangement). Example: "am going to the cinema"</div>
+      <p>1. This weekend I <span class="hl-pc">[am + verb-ing]</span> because I already planned it with my friend.</p>
+      <div class="hint">💡 Present continuous (arrangement). e.g. "am going to the cinema"</div>
       <textarea class="complete-textarea" id="comp1" placeholder="I am ...ing ..."></textarea>
       <div class="word-counter" id="wc1">0 words</div>
     </div>
     <div class="complete-item">
-      <p>2. My school <span style="color:var(--pres-simp); font-weight:800">[present simple]</span> at a specific time every day. Write the real schedule!</p>
-      <div class="hint">💡 Use present simple (official schedule). Example: "starts at 7:00 am"</div>
+      <p>2. My school <span class="hl-ps">[present simple]</span> at a specific time every day. Write the real schedule!</p>
+      <div class="hint">💡 Present simple (schedule). e.g. "starts at 7:00 am"</div>
       <textarea class="complete-textarea" id="comp2" placeholder="My school starts/finishes/opens..."></textarea>
       <div class="word-counter" id="wc2">0 words</div>
     </div>
     <div class="complete-item">
-      <p>3. I think in 10 years, technology <span style="color:var(--will); font-weight:800">[will]</span> in an amazing way.</p>
-      <div class="hint">💡 Use will (prediction about the future)</div>
+      <p>3. I think in 10 years, technology <span class="hl-will">[will]</span> in an amazing way.</p>
+      <div class="hint">💡 Will (prediction about the future)</div>
       <textarea class="complete-textarea" id="comp3" placeholder="I think in 10 years, technology will ..."></textarea>
       <div class="word-counter" id="wc3">0 words</div>
     </div>
     <div class="complete-item">
-      <p>4. For the school holidays, my family <span style="color:var(--going); font-weight:800">[be going to]</span> because we already decided.</p>
-      <div class="hint">💡 Use be going to (prior plan)</div>
+      <p>4. For the school holidays, my family <span class="hl-going">[be going to]</span> because we already decided.</p>
+      <div class="hint">💡 Be going to (prior plan)</div>
       <textarea class="complete-textarea" id="comp4" placeholder="My family is going to ..."></textarea>
       <div class="word-counter" id="wc4">0 words</div>
     </div>
 
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkComplete()">✅ Submit Sentences</button>
-      <button class="btn btn-reset" onclick="resetComplete()">🔄 Reset</button>
+      <button class="btn btn-check" onclick="checkComplete()">Submit Sentences</button>
+      <button class="btn btn-reset" onclick="resetComplete()">Reset</button>
     </div>
     <div class="feedback-box" id="comp-feedback"></div>
   </div>
-</section>
 
-<!-- ===== EXERCISE 8: WRITING PRACTICE ===== -->
-<section id="ex8">
-  <div class="ex-card ex-write">
+  <!-- EX 8: Writing -->
+  <div class="ex-card ex-panel" data-panel="8" style="--ex-c1: var(--pres-simp); --ex-c2: #14b8a6;">
     <div class="ex-header">
       <div class="ex-num">8</div>
       <div>
@@ -1362,244 +1719,599 @@
         <div class="ex-type-tag">Use ALL four future forms in your writing</div>
       </div>
     </div>
-    <div class="instructions">
-      <strong>📋 Instructions:</strong> Write a short paragraph (40–60 words) using at least one example of each future form. Use the checklist to guide you.
-    </div>
+    <div class="instructions"><strong>Instructions:</strong> Write a short paragraph (40–60 words) using at least one example of each future form.</div>
 
     <div class="writing-prompt">
-      <h4>✍️ Prompt: My Plans for the Weekend</h4>
+      <h4>✍️ My Plans for the Weekend</h4>
       <p>Write about your real or imaginary weekend. Include:</p>
       <ul>
-        <li>🔵 Something you <strong>will</strong> do (prediction or spontaneous decision)</li>
-        <li>🔴 Something you <strong>are going to</strong> do (prior plan)</li>
-        <li>🟣 Something you <strong>are [verb]-ing</strong> (fixed arrangement with someone)</li>
-        <li>🟢 A scheduled event that <strong>starts/opens/begins</strong> at a specific time</li>
+        <li>Something you <strong>will</strong> do (prediction or spontaneous)</li>
+        <li>Something you <strong>are going to</strong> do (prior plan)</li>
+        <li>Something you <strong>are [verb]-ing</strong> (arrangement with someone)</li>
+        <li>A scheduled event that <strong>starts/opens/begins</strong> at a specific time</li>
       </ul>
     </div>
 
-    <textarea class="writing-textarea" id="writing1" placeholder="This weekend I am going to..." oninput="countWords('writing1','wc-writing')"></textarea>
+    <textarea class="writing-textarea" id="writing1" placeholder="This weekend I am going to..."></textarea>
     <div class="word-counter" id="wc-writing">0 words (aim for 40–60)</div>
 
-    <div style="margin-top:20px;">
-      <h4 style="margin-bottom:12px; font-size:0.95rem;">✅ Self-check: Have you included all four forms?</h4>
-      <div style="display:flex; flex-wrap:wrap; gap:10px;">
-        <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;"><input type="checkbox" id="chk-will" style="accent-color:var(--will);width:18px;height:18px"> <span class="hl-will">Will</span></label>
-        <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;"><input type="checkbox" id="chk-going" style="accent-color:var(--going);width:18px;height:18px"> <span class="hl-going">Be going to</span></label>
-        <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;"><input type="checkbox" id="chk-pc" style="accent-color:var(--pres-cont);width:18px;height:18px"> <span class="hl-pc">Present Continuous</span></label>
-        <label style="display:flex;align-items:center;gap:8px;font-size:0.9rem;cursor:pointer;"><input type="checkbox" id="chk-ps" style="accent-color:var(--pres-simp);width:18px;height:18px"> <span class="hl-ps">Present Simple</span></label>
+    <div class="checklist">
+      <h4>✅ Have you included all four forms?</h4>
+      <div class="checklist-row">
+        <label><input type="checkbox" id="chk-will" style="accent-color:var(--will)"> <span class="hl-will">Will</span></label>
+        <label><input type="checkbox" id="chk-going" style="accent-color:var(--going)"> <span class="hl-going">Be going to</span></label>
+        <label><input type="checkbox" id="chk-pc" style="accent-color:var(--pres-cont)"> <span class="hl-pc">Present Continuous</span></label>
+        <label><input type="checkbox" id="chk-ps" style="accent-color:var(--pres-simp)"> <span class="hl-ps">Present Simple</span></label>
       </div>
     </div>
 
     <div class="btn-row">
-      <button class="btn btn-check" onclick="checkWriting()">✅ Submit Writing</button>
-      <button class="btn btn-reset" onclick="resetWriting()">🔄 Clear</button>
+      <button class="btn btn-check" onclick="checkWriting()">Submit Writing</button>
+      <button class="btn btn-reset" onclick="resetWriting()">Clear</button>
     </div>
     <div class="feedback-box" id="write-feedback"></div>
   </div>
 </section>
 
-<hr class="divider">
-
-<!-- ===== ANSWER REVIEW ===== -->
-<section id="answers">
-  <h2 class="section-title">
-    <span class="icon" style="background:#1a1a2e; color:#ffd166">🗝️</span>
-    Answer Review
-  </h2>
-
-  <!-- PASSWORD GATE -->
-  <div id="ak-gate" style="
-    background: linear-gradient(135deg, #1a1a2e, #2d2d5e);
-    border-radius: var(--radius);
-    padding: 48px 32px;
-    text-align: center;
-    box-shadow: var(--shadow);
-  ">
-    <div style="font-size:3rem; margin-bottom:16px;">🔐</div>
-    <h3 style="font-family:'Poppins',sans-serif; color:#ffd166; font-size:1.4rem; margin-bottom:10px;">Teacher Access Only</h3>
-    <p style="color:#9ca3af; font-size:0.93rem; margin-bottom:28px; max-width:400px; margin-left:auto; margin-right:auto;">
-      This section contains the official answer key. Enter the teacher password to unlock it.
-    </p>
-    <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:14px;">
-      <div style="position:relative;">
-        <input
-          type="password"
-          id="ak-password-input"
-          placeholder="Enter password…"
-          onkeydown="if(event.key==='Enter') unlockAnswerKey()"
-          style="
-            padding: 13px 48px 13px 20px;
-            border-radius: 12px;
-            border: 2px solid #3d3d6e;
-            background: rgba(255,255,255,0.07);
-            color: #fff;
-            font-family: 'Nunito', sans-serif;
-            font-size: 1rem;
-            width: 240px;
-            outline: none;
-            transition: border-color .2s;
-          "
-          onfocus="this.style.borderColor='#ffd166'"
-          onblur="this.style.borderColor='#3d3d6e'"
-        >
-        <span id="ak-eye-btn" onclick="toggleAKPassword()" style="
-          position:absolute; right:14px; top:50%; transform:translateY(-50%);
-          cursor:pointer; font-size:1.1rem; user-select:none; opacity:0.7;
-        ">👁️</span>
-      </div>
-      <button onclick="unlockAnswerKey()" style="
-        padding: 13px 28px;
-        border-radius: 12px;
-        border: none;
-        background: linear-gradient(135deg, #ffd166, #f4a261);
-        color: #1a1a2e;
-        font-family: 'Nunito', sans-serif;
-        font-size: 0.97rem;
-        font-weight: 800;
-        cursor: pointer;
-        transition: transform .2s, box-shadow .2s;
-        box-shadow: 0 4px 16px rgba(255,209,102,0.35);
-      "
-      onmouseover="this.style.transform='translateY(-2px)'"
-      onmouseout="this.style.transform='none'">
-        🔓 Unlock
-      </button>
-    </div>
-    <div id="ak-error" style="
-      color: #f72585;
-      font-size: 0.88rem;
-      font-weight: 700;
-      min-height: 22px;
-      transition: opacity .3s;
-    "></div>
-    <p style="color:#4b5563; font-size:0.78rem; margin-top:18px;">
-      🎓 For teachers only · Students: complete the exercises first!
-    </p>
+<!-- ============ TAB: ANSWERS ============ -->
+<section class="tab-panel" id="tab-answers">
+  <div class="section-head">
+    <h2>Answer Key</h2>
+    <p>Protected section for teachers. Enter the password to view all official answers.</p>
   </div>
 
-  <!-- ANSWER KEY CONTENT (hidden until unlocked) -->
-  <div id="ak-content" style="display:none;">
-    <div style="
-      display:flex; align-items:center; justify-content:space-between;
-      flex-wrap:wrap; gap:12px; margin-bottom:20px;
-    ">
-      <div style="
-        display:flex; align-items:center; gap:10px;
-        background:#d1fae5; border:1.5px solid #06d6a0;
-        border-radius:12px; padding:10px 18px;
-        font-size:0.88rem; font-weight:700; color:#065f46;
-      ">
-        ✅ Answer Key unlocked — Teacher view active
+  <div class="gate" id="ak-gate">
+    <div class="gate-icon">🔐</div>
+    <h3>Teacher Access Only</h3>
+    <p>This section contains the official answer key. Enter the teacher password to unlock it.</p>
+    <div class="gate-row">
+      <div class="pw-wrap">
+        <input type="password" id="ak-password-input" class="pw-input" placeholder="Enter password…" onkeydown="if(event.key==='Enter') unlockAnswerKey()">
+        <span class="eye-btn" id="ak-eye-btn" onclick="toggleAKPassword()">👁️</span>
       </div>
-      <button onclick="lockAnswerKey()" style="
-        padding: 9px 20px;
-        border-radius: 10px;
-        border: 2px solid #f72585;
-        background: #fff0f8;
-        color: #f72585;
-        font-family: 'Nunito', sans-serif;
-        font-size: 0.85rem;
-        font-weight: 800;
-        cursor: pointer;
-        transition: background .2s;
-      "
-      onmouseover="this.style.background='#ffe4f0'"
-      onmouseout="this.style.background='#fff0f8'">
-        🔒 Lock Again
-      </button>
+      <button class="unlock-btn" onclick="unlockAnswerKey()">🔓 Unlock</button>
+    </div>
+    <div class="error-msg" id="ak-error"></div>
+    <p class="gate-hint">For teachers only · Students: complete the exercises first!</p>
+  </div>
+
+  <div id="ak-content" style="display:none;">
+    <div class="unlock-bar">
+      <span>✅ Answer Key unlocked — Teacher view active</span>
+      <button class="lock-btn" onclick="lockAnswerKey()">🔒 Lock Again</button>
     </div>
 
     <div class="answer-key">
-      <h2>📋 Official Answer Key</h2>
+      <h2>Official Answer Key</h2>
 
       <div class="ak-section">
         <h3>Exercise 1 – Multiple Choice</h3>
-        <div class="ak-item"><span class="q-num">Q1:</span> <span class="a-text">The phone is ringing. Don't worry, I _____ answer it.</span> → <span class="a-answer">B) will answer</span> <span style="color:#9ca3af">(spontaneous decision)</span></div>
-        <div class="ak-item"><span class="q-num">Q2:</span> <span class="a-text">I have decided. Next year I _____</span> → <span class="a-answer">C) am going to learn</span> <span style="color:#9ca3af">(prior plan)</span></div>
-        <div class="ak-item"><span class="q-num">Q3:</span> <span class="a-text">The concert _____ at 8 pm.</span> → <span class="a-answer">B) starts</span> <span style="color:#9ca3af">(timetable)</span></div>
-        <div class="ak-item"><span class="q-num">Q4:</span> <span class="a-text">I _____ my cousin at the mall this Saturday.</span> → <span class="a-answer">A) am meeting</span> <span style="color:#9ca3af">(arrangement)</span></div>
-        <div class="ak-item"><span class="q-num">Q5:</span> <span class="a-text">I think electric cars _____</span> → <span class="a-answer">B) will</span> <span style="color:#9ca3af">(opinion/prediction)</span></div>
-        <div class="ak-item"><span class="q-num">Q6:</span> <span class="a-text">The school bus _____ at 7:45</span> → <span class="a-answer">C) leaves</span> <span style="color:#9ca3af">(timetable)</span></div>
+        <div class="ak-item"><span class="q-num">Q1:</span><span><span class="a-answer">B) will answer</span> <span class="a-text">— spontaneous decision</span></span></div>
+        <div class="ak-item"><span class="q-num">Q2:</span><span><span class="a-answer">C) am going to learn</span> <span class="a-text">— prior plan</span></span></div>
+        <div class="ak-item"><span class="q-num">Q3:</span><span><span class="a-answer">B) starts</span> <span class="a-text">— timetable</span></span></div>
+        <div class="ak-item"><span class="q-num">Q4:</span><span><span class="a-answer">A) am meeting</span> <span class="a-text">— arrangement</span></span></div>
+        <div class="ak-item"><span class="q-num">Q5:</span><span><span class="a-answer">B) will</span> <span class="a-text">— opinion/prediction</span></span></div>
+        <div class="ak-item"><span class="q-num">Q6:</span><span><span class="a-answer">C) leaves</span> <span class="a-text">— timetable</span></span></div>
       </div>
 
       <div class="ak-section">
         <h3>Exercise 2 – Fill in the Blanks</h3>
-        <div class="ak-item"><span class="q-num">1.</span> <span class="a-answer">will call</span> <span style="color:#9ca3af">– spontaneous promise</span></div>
-        <div class="ak-item"><span class="q-num">2.</span> <span class="a-answer">are having dinner</span> <span style="color:#9ca3af">– arrangement (booked restaurant)</span></div>
-        <div class="ak-item"><span class="q-num">3.</span> <span class="a-answer">is going to buy</span> <span style="color:#9ca3af">– prior plan (saved money)</span></div>
-        <div class="ak-item"><span class="q-num">4.</span> <span class="a-answer">starts</span> <span style="color:#9ca3af">– official schedule (every Monday)</span></div>
-        <div class="ak-item"><span class="q-num">5.</span> <span class="a-answer">is going to hit</span> <span style="color:#9ca3af">– evidence-based prediction</span></div>
-        <div class="ak-item"><span class="q-num">6.</span> <span class="a-answer">will be</span> <span style="color:#9ca3af">– prediction (I think)</span></div>
-        <div class="ak-item"><span class="q-num">7.</span> <span class="a-answer">am flying</span> <span style="color:#9ca3af">– arrangement (tickets booked)</span></div>
-        <div class="ak-item"><span class="q-num">8.</span> <span class="a-answer">opens</span> <span style="color:#9ca3af">– fixed annual event</span></div>
+        <div class="ak-item"><span class="q-num">1.</span><span><span class="a-answer">will call</span> <span class="a-text">— spontaneous promise</span></span></div>
+        <div class="ak-item"><span class="q-num">2.</span><span><span class="a-answer">are having dinner</span> <span class="a-text">— booked arrangement</span></span></div>
+        <div class="ak-item"><span class="q-num">3.</span><span><span class="a-answer">is going to buy</span> <span class="a-text">— prior plan</span></span></div>
+        <div class="ak-item"><span class="q-num">4.</span><span><span class="a-answer">starts</span> <span class="a-text">— official schedule</span></span></div>
+        <div class="ak-item"><span class="q-num">5.</span><span><span class="a-answer">is going to hit</span> <span class="a-text">— evidence-based prediction</span></span></div>
+        <div class="ak-item"><span class="q-num">6.</span><span><span class="a-answer">will be</span> <span class="a-text">— prediction (I think)</span></span></div>
+        <div class="ak-item"><span class="q-num">7.</span><span><span class="a-answer">am flying</span> <span class="a-text">— arrangement (tickets booked)</span></span></div>
+        <div class="ak-item"><span class="q-num">8.</span><span><span class="a-answer">opens</span> <span class="a-text">— fixed annual event</span></span></div>
       </div>
 
       <div class="ak-section">
         <h3>Exercise 3 – Matching</h3>
-        <div class="ak-item"><span class="q-num">1→A</span> <span class="a-answer">Be Going To</span> <span style="color:#9ca3af">(decided plan: study harder)</span></div>
-        <div class="ak-item"><span class="q-num">2→B</span> <span class="a-answer">Present Simple</span> <span style="color:#9ca3af">(timetable: flight schedule)</span></div>
-        <div class="ak-item"><span class="q-num">3→C</span> <span class="a-answer">Will</span> <span style="color:#9ca3af">(spontaneous offer)</span></div>
-        <div class="ak-item"><span class="q-num">4→D</span> <span class="a-answer">Present Continuous</span> <span style="color:#9ca3af">(arrangement: video call)</span></div>
-        <div class="ak-item"><span class="q-num">5→E</span> <span class="a-answer">Will</span> <span style="color:#9ca3af">(prediction: probably score)</span></div>
-        <div class="ak-item"><span class="q-num">6→F</span> <span class="a-answer">Present Continuous</span> <span style="color:#9ca3af">(arrangement: holiday)</span></div>
+        <div class="ak-item"><span class="q-num">1→A</span><span><span class="a-answer">Be Going To</span> <span class="a-text">— decided plan</span></span></div>
+        <div class="ak-item"><span class="q-num">2→B</span><span><span class="a-answer">Present Simple</span> <span class="a-text">— flight schedule</span></span></div>
+        <div class="ak-item"><span class="q-num">3→C</span><span><span class="a-answer">Will</span> <span class="a-text">— spontaneous offer</span></span></div>
+        <div class="ak-item"><span class="q-num">4→D</span><span><span class="a-answer">Present Continuous</span> <span class="a-text">— video call arrangement</span></span></div>
+        <div class="ak-item"><span class="q-num">5→E</span><span><span class="a-answer">Will</span> <span class="a-text">— prediction (probably)</span></span></div>
+        <div class="ak-item"><span class="q-num">6→F</span><span><span class="a-answer">Present Continuous</span> <span class="a-text">— holiday arrangement</span></span></div>
       </div>
 
       <div class="ak-section">
         <h3>Exercise 4 – Reading Comprehension</h3>
-        <div class="ak-item"><span class="q-num">Q1:</span> <span class="a-answer">A)</span> <span style="color:#9ca3af">Official school event with a fixed time → Present Simple</span></div>
-        <div class="ak-item"><span class="q-num">Q2:</span> <span class="a-answer">B)</span> <span style="color:#9ca3af">Fixed arrangement with teammates → Present Continuous</span></div>
-        <div class="ak-item"><span class="q-num">Q3:</span> <span class="a-answer">C)</span> <span style="color:#9ca3af">They planned it in advance → Be Going To</span></div>
-        <div class="ak-item"><span class="q-num">Q4:</span> <span class="a-answer">A)</span> <span style="color:#9ca3af">Spontaneous offer at moment of speaking → Will</span></div>
+        <div class="ak-item"><span class="q-num">Q1:</span><span><span class="a-answer">A</span> <span class="a-text">— Official school event → Present Simple</span></span></div>
+        <div class="ak-item"><span class="q-num">Q2:</span><span><span class="a-answer">B</span> <span class="a-text">— Fixed arrangement → Present Continuous</span></span></div>
+        <div class="ak-item"><span class="q-num">Q3:</span><span><span class="a-answer">C</span> <span class="a-text">— Planned in advance → Be Going To</span></span></div>
+        <div class="ak-item"><span class="q-num">Q4:</span><span><span class="a-answer">A</span> <span class="a-text">— Spontaneous offer → Will</span></span></div>
       </div>
 
       <div class="ak-section">
         <h3>Exercise 5 – Correct the Mistakes</h3>
-        <div class="ak-item"><span class="q-num">1.</span> <span class="a-answer">I will answer the door.</span></div>
-        <div class="ak-item"><span class="q-num">2.</span> <span class="a-answer">CORRECT – "is going to drop" is right (evidence)</span></div>
-        <div class="ak-item"><span class="q-num">3.</span> <span class="a-answer">We are having a meeting with the principal tomorrow at 2 pm.</span></div>
-        <div class="ak-item"><span class="q-num">4.</span> <span class="a-answer">The school starts at 7 am every day.</span></div>
-        <div class="ak-item"><span class="q-num">5.</span> <span class="a-answer">I will call you right now!</span></div>
+        <div class="ak-item"><span class="q-num">1.</span><span class="a-answer">I will answer the door.</span></div>
+        <div class="ak-item"><span class="q-num">2.</span><span class="a-answer">CORRECT — "is going to drop" is right (evidence)</span></div>
+        <div class="ak-item"><span class="q-num">3.</span><span class="a-answer">We are having a meeting with the principal tomorrow at 2 pm.</span></div>
+        <div class="ak-item"><span class="q-num">4.</span><span class="a-answer">The school starts at 7 am every day.</span></div>
+        <div class="ak-item"><span class="q-num">5.</span><span class="a-answer">I will call you right now!</span></div>
       </div>
 
       <div class="ak-section">
         <h3>Exercise 6 – Identify the Form</h3>
-        <div class="ak-item"><span class="q-num">1.</span> <span class="a-answer">Present Simple</span> <span style="color:#9ca3af">(finishes – schedule)</span></div>
-        <div class="ak-item"><span class="q-num">2.</span> <span class="a-answer">Present Continuous</span> <span style="color:#9ca3af">(I'm visiting – arrangement)</span></div>
-        <div class="ak-item"><span class="q-num">3.</span> <span class="a-answer">Will</span> <span style="color:#9ca3af">(won't like – prediction)</span></div>
-        <div class="ak-item"><span class="q-num">4.</span> <span class="a-answer">Be Going To</span> <span style="color:#9ca3af">(going to plant – prior plan)</span></div>
-        <div class="ak-item"><span class="q-num">5.</span> <span class="a-answer">Present Simple</span> <span style="color:#9ca3af">(opens – fixed event)</span></div>
-        <div class="ak-item"><span class="q-num">6.</span> <span class="a-answer">Present Continuous</span> <span style="color:#9ca3af">(I'm presenting – arrangement)</span></div>
+        <div class="ak-item"><span class="q-num">1.</span><span><span class="a-answer">Present Simple</span> <span class="a-text">— finishes (schedule)</span></span></div>
+        <div class="ak-item"><span class="q-num">2.</span><span><span class="a-answer">Present Continuous</span> <span class="a-text">— I'm visiting (arrangement)</span></span></div>
+        <div class="ak-item"><span class="q-num">3.</span><span><span class="a-answer">Will</span> <span class="a-text">— won't like (prediction)</span></span></div>
+        <div class="ak-item"><span class="q-num">4.</span><span><span class="a-answer">Be Going To</span> <span class="a-text">— going to plant (prior plan)</span></span></div>
+        <div class="ak-item"><span class="q-num">5.</span><span><span class="a-answer">Present Simple</span> <span class="a-text">— opens (fixed event)</span></span></div>
+        <div class="ak-item"><span class="q-num">6.</span><span><span class="a-answer">Present Continuous</span> <span class="a-text">— I'm presenting (arrangement)</span></span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== REFLECTION ===== -->
-<section id="reflection">
+<!-- ============ TAB: REFLECTION ============ -->
+<section class="tab-panel" id="tab-reflection">
+  <div class="section-head">
+    <h2>Final Reflection</h2>
+    <p>Take a moment to think about what you've learned and how you can apply it.</p>
+  </div>
+
   <div class="reflection-card">
-    <h2>💭 Final Reflection</h2>
-    <p>Think about what you learned today. Answer this question in English (2–4 sentences):</p>
-    <p style="font-size:1.1rem; font-weight:800; margin-bottom:20px;">"What is the most useful future form for your daily life, and why? Give one personal example."</p>
-    <textarea class="reflection-textarea" placeholder="For example: I think 'be going to' is the most useful for me because I often make plans with my friends. For example, this Friday I am going to..."></textarea>
-    <br><br>
-    <button class="btn" style="background:rgba(255,255,255,0.25); color:#fff; border:2px solid rgba(255,255,255,0.5); margin:0 auto;" onclick="submitReflection()">
-      💫 Submit My Reflection
-    </button>
-    <div id="reflection-feedback" style="margin-top:16px; font-size:0.95rem; opacity:0; transition: opacity .5s;"></div>
+    <h2>💭 Think &amp; Write</h2>
+    <p class="lead">Reflect on today's lesson. Writing helps you remember what you learned and connect it to your real life.</p>
+    <div class="question">"What is the most useful future form for your daily life, and why? Give one personal example."</div>
+    <textarea class="reflection-textarea" id="reflection-text" placeholder="For example: I think 'be going to' is the most useful for me because I often make plans with my friends. For example, this Friday I am going to..."></textarea>
+    <button class="btn btn-reflect" onclick="submitReflection()">Submit My Reflection</button>
+    <div id="reflection-feedback" style="margin-top:14px; font-size:0.92rem; opacity:0; transition: opacity .4s;"></div>
+  </div>
+</section>
+
+<!-- ============ TAB: ABSTRACT NOUNS ============ -->
+<section class="tab-panel" id="tab-abstract">
+  <div class="section-head">
+    <h2>Abstract Nouns <span style="font-size:0.7rem; font-weight:700; padding:3px 10px; border-radius:20px; background:#fff7ed; color:var(--an-primary); margin-left:6px; vertical-align:middle;">Protected</span></h2>
+    <p>A complete lesson on abstract nouns — what they are, examples, and practice exercises.</p>
+  </div>
+
+  <!-- AN GATE -->
+  <div class="an-gate" id="an-gate">
+    <div class="an-gate-icon">🔐</div>
+    <h3 style="color:var(--an-accent);">Student Section — Enter Password</h3>
+    <p>This section contains grammar notes, resources, and exercises about Abstract Nouns. Ask your teacher for the access code.</p>
+    <div class="gate-row">
+      <div class="pw-wrap">
+        <input type="password" id="an-pw-input" class="pw-input" placeholder="Password…" onkeydown="if(event.key==='Enter') anUnlock()">
+        <span class="eye-btn" id="an-eye" onclick="anToggleEye()">👁️</span>
+      </div>
+      <button class="an-unlock-btn" onclick="anUnlock()">🔓 Enter</button>
+    </div>
+    <div class="error-msg" id="an-error"></div>
+    <p class="gate-hint">For students · Password provided by your teacher</p>
+  </div>
+
+  <!-- AN CONTENT -->
+  <div id="an-content" style="display:none;">
+    <div class="unlock-bar" style="background:#fff7ed; border-color:#fed7aa; color:var(--an-primary);">
+      <span>✅ Section unlocked — Welcome, student!</span>
+      <button class="lock-btn" onclick="anLock()">🔒 Lock section</button>
+    </div>
+
+    <!-- Sub-navigation for Abstract Nouns -->
+    <div class="an-section-nav">
+      <button class="an-sec-pill active" data-ansec="intro">📖 Intro</button>
+      <button class="an-sec-pill" data-ansec="examples">💡 Examples</button>
+      <button class="an-sec-pill" data-ansec="resources">🎬 Resources</button>
+      <button class="an-sec-pill" data-ansec="exercises">🏋️ Exercises</button>
+    </div>
+
+    <!-- INTRO -->
+    <div class="an-sub-panel active" data-anpanel="intro">
+      <div class="an-banner">
+        <h2>What are <span>Abstract Nouns</span>?</h2>
+        <p>Abstract nouns are words that name ideas, feelings, qualities, and states — things you cannot touch, see, hear, smell, or taste. They exist only in the mind!</p>
+      </div>
+
+      <div class="an-def-grid">
+        <div class="an-def-card concrete">
+          <span class="an-card-badge">Concrete Noun</span>
+          <h3>👁️ You CAN sense it</h3>
+          <p>A concrete noun names something physical — you can touch it, see it, hear it, smell it, or taste it. It exists in the real world.</p>
+          <div class="an-chip-row">
+            <span class="an-chip">🍎 apple</span>
+            <span class="an-chip">🐕 dog</span>
+            <span class="an-chip">🪑 chair</span>
+            <span class="an-chip">🌧️ rain</span>
+            <span class="an-chip">📚 book</span>
+            <span class="an-chip">🌺 flower</span>
+          </div>
+        </div>
+        <div class="an-def-card abstract">
+          <span class="an-card-badge">Abstract Noun</span>
+          <h3>💭 You CANNOT sense it</h3>
+          <p>An abstract noun names something that only exists as an idea, feeling, or concept. You cannot touch it, but you can experience it.</p>
+          <div class="an-chip-row">
+            <span class="an-chip">❤️ love</span>
+            <span class="an-chip">😄 happiness</span>
+            <span class="an-chip">🦁 courage</span>
+            <span class="an-chip">🕊️ freedom</span>
+            <span class="an-chip">😰 fear</span>
+            <span class="an-chip">🤝 honesty</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXAMPLES -->
+    <div class="an-sub-panel" data-anpanel="examples">
+      <div class="section-head">
+        <h2 style="font-size:1.3rem;">Common Abstract Nouns</h2>
+        <p>Ten frequent abstract nouns you'll meet in everyday English. Tap or hover to see them grow!</p>
+      </div>
+      <div class="an-nouns-grid">
+        <div class="an-noun-card"><div class="an-emoji">❤️</div><div class="an-word">Love</div><div class="an-def">a deep feeling of affection</div></div>
+        <div class="an-noun-card"><div class="an-emoji">😄</div><div class="an-word">Happiness</div><div class="an-def">the state of being joyful</div></div>
+        <div class="an-noun-card"><div class="an-emoji">🦁</div><div class="an-word">Courage</div><div class="an-def">bravery in difficult moments</div></div>
+        <div class="an-noun-card"><div class="an-emoji">🕊️</div><div class="an-word">Freedom</div><div class="an-def">the right to act as you choose</div></div>
+        <div class="an-noun-card"><div class="an-emoji">🤝</div><div class="an-word">Honesty</div><div class="an-def">telling the truth always</div></div>
+        <div class="an-noun-card"><div class="an-emoji">😰</div><div class="an-word">Fear</div><div class="an-def">feeling of danger or worry</div></div>
+        <div class="an-noun-card"><div class="an-emoji">🌿</div><div class="an-word">Kindness</div><div class="an-def">being friendly and generous</div></div>
+        <div class="an-noun-card"><div class="an-emoji">⚖️</div><div class="an-word">Justice</div><div class="an-def">fairness and equal treatment</div></div>
+        <div class="an-noun-card"><div class="an-emoji">🧠</div><div class="an-word">Wisdom</div><div class="an-def">knowledge used to make good decisions</div></div>
+        <div class="an-noun-card"><div class="an-emoji">🌈</div><div class="an-word">Hope</div><div class="an-def">believing good things will happen</div></div>
+      </div>
+
+      <div class="section-head">
+        <h2 style="font-size:1.3rem;">Example Sentences</h2>
+        <p>See how these nouns appear in real, everyday sentences.</p>
+      </div>
+      <ul class="an-sentence-list">
+        <li><span class="an-icon">❤️</span><span>She showed a lot of <strong>love</strong> when she helped the injured bird.</span></li>
+        <li><span class="an-icon">😄</span><span><strong>Happiness</strong> comes from helping others and being grateful.</span></li>
+        <li><span class="an-icon">🦁</span><span>It takes <strong>courage</strong> to speak in front of the whole class.</span></li>
+        <li><span class="an-icon">🕊️</span><span>Every child deserves <strong>freedom</strong> to learn and play safely.</span></li>
+        <li><span class="an-icon">🤝</span><span><strong>Honesty</strong> is the most important quality a friend can have.</span></li>
+        <li><span class="an-icon">😰</span><span>She overcame her <strong>fear</strong> of the dark by using a night lamp.</span></li>
+        <li><span class="an-icon">🌿</span><span>His <strong>kindness</strong> made everyone in the class feel welcome.</span></li>
+        <li><span class="an-icon">🌈</span><span>Even in difficult times, we must hold on to <strong>hope</strong>.</span></li>
+      </ul>
+    </div>
+
+    <!-- RESOURCES -->
+    <div class="an-sub-panel" data-anpanel="resources">
+      <div class="section-head">
+        <h2 style="font-size:1.3rem;">Videos &amp; Interactive Resources</h2>
+        <p>Watch and play to consolidate your knowledge of abstract nouns.</p>
+      </div>
+
+      <h4 style="font-family:'Poppins', sans-serif; font-size:0.95rem; font-weight:700; margin-bottom:14px; color:var(--text);">📹 Videos</h4>
+      <div class="an-resources-grid">
+        <div class="an-res-card">
+          <div class="an-res-iframe-wrap">
+            <iframe src="https://www.youtube.com/embed/I7BWwChBIu4" allowfullscreen loading="lazy" title="Abstract Nouns Video 1"></iframe>
+          </div>
+          <div class="an-res-body">
+            <div class="an-res-tag">Video 1</div>
+            <h4>Abstract Nouns Explained</h4>
+            <p>A clear and simple explanation with lots of examples.</p>
+          </div>
+        </div>
+        <div class="an-res-card">
+          <div class="an-res-iframe-wrap">
+            <iframe src="https://www.youtube.com/embed/gPUtfOJ0Qcs" allowfullscreen loading="lazy" title="Abstract Nouns Video 2"></iframe>
+          </div>
+          <div class="an-res-body">
+            <div class="an-res-tag">Video 2</div>
+            <h4>Concrete vs. Abstract Nouns</h4>
+            <p>Learn the key differences between concrete and abstract nouns step by step.</p>
+          </div>
+        </div>
+      </div>
+
+      <h4 style="font-family:'Poppins', sans-serif; font-size:0.95rem; font-weight:700; margin: 24px 0 14px; color:var(--text);">🎮 Interactive Practice (Wordwall)</h4>
+      <div class="an-resources-grid">
+        <div class="an-res-card">
+          <div class="an-res-body" style="padding:18px 20px;">
+            <div class="an-res-tag">Activity 1</div>
+            <h4>Abstract Nouns Quiz</h4>
+            <p>Test what you know! Identify abstract nouns in different sentences.</p>
+            <a class="an-ext-link" href="https://wordwall.net/resource/4518178/english/abstract-nouns" target="_blank" rel="noopener">Open Activity →</a>
+          </div>
+        </div>
+        <div class="an-res-card">
+          <div class="an-res-body" style="padding:18px 20px;">
+            <div class="an-res-tag">Activity 2</div>
+            <h4>Abstract Nouns Game</h4>
+            <p>Play and learn! Match abstract nouns to their correct definitions.</p>
+            <a class="an-ext-link" href="https://wordwall.net/resource/4503728/english/abstract-nouns" target="_blank" rel="noopener">Open Activity →</a>
+          </div>
+        </div>
+        <div class="an-res-card">
+          <div class="an-res-body" style="padding:18px 20px;">
+            <div class="an-res-tag">Activity 3</div>
+            <h4>Abstract Nouns Maze</h4>
+            <p>Navigate the maze by choosing the correct abstract noun at each step!</p>
+            <a class="an-ext-link" href="https://wordwall.net/resource/4517472/english/abstract-nouns-maze" target="_blank" rel="noopener">Open Activity →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXERCISES -->
+    <div class="an-sub-panel" data-anpanel="exercises">
+      <div class="section-head">
+        <h2 style="font-size:1.3rem;">Practice Exercises</h2>
+        <p>Four exercises to test your understanding of abstract nouns.</p>
+      </div>
+
+      <div class="practice-toolbar" id="anExerciseNav">
+        <button class="ex-pill active" data-anex="A"><span class="num">A</span> Fill Blank</button>
+        <button class="ex-pill" data-anex="B"><span class="num">B</span> Reading</button>
+        <button class="ex-pill" data-anex="C"><span class="num">C</span> Matching</button>
+        <button class="ex-pill" data-anex="D"><span class="num">D</span> Multiple Choice</button>
+      </div>
+
+      <!-- AN EX A: Fill -->
+      <div class="ex-card an-ex-panel active" data-anpanel-ex="A" style="--ex-c1: var(--an-primary); --ex-c2: #f59e0b;">
+        <div class="ex-header">
+          <div class="ex-num">A</div>
+          <div>
+            <div class="ex-title">Fill in the Blank</div>
+            <div class="ex-type-tag">Complete each sentence with an abstract noun</div>
+          </div>
+        </div>
+        <div class="instructions"><strong>Instructions:</strong> Use the following abstract nouns to complete the sentences. Each word is used once.</div>
+        <div class="example-box"><strong>Word box:</strong> <em>courage · happiness · freedom · honesty · kindness · fear · wisdom · hope</em><br><strong>Example:</strong> She felt great <u>happiness</u> when she received her exam results.</div>
+
+        <div class="fill-sentence"><span>1. It takes real</span>
+          <input class="an-blank" id="an-f1" placeholder="…" data-answer="courage">
+          <span>to tell the truth when you are scared.</span></div>
+        <div class="fill-sentence"><span>2. The students enjoyed the</span>
+          <input class="an-blank" id="an-f2" placeholder="…" data-answer="freedom">
+          <span>to choose their own topics.</span></div>
+        <div class="fill-sentence"><span>3.</span>
+          <input class="an-blank" id="an-f3" placeholder="…" data-answer="honesty">
+          <span>is the best policy — always tell the truth.</span></div>
+        <div class="fill-sentence"><span>4. The teacher showed great</span>
+          <input class="an-blank" id="an-f4" placeholder="…" data-answer="kindness">
+          <span>by helping every student after class.</span></div>
+        <div class="fill-sentence"><span>5. Even in difficult situations, we must keep</span>
+          <input class="an-blank" id="an-f5" placeholder="…" data-answer="hope">
+          <span>and keep trying.</span></div>
+        <div class="fill-sentence"><span>6. His grandmother's</span>
+          <input class="an-blank" id="an-f6" placeholder="…" data-answer="wisdom">
+          <span>helped him make the right decision.</span></div>
+        <div class="fill-sentence"><span>7. Many people have a</span>
+          <input class="an-blank" id="an-f7" placeholder="…" data-answer="fear">
+          <span>of speaking in public for the first time.</span></div>
+        <div class="fill-sentence"><span>8. True</span>
+          <input class="an-blank" id="an-f8" placeholder="…" data-answer="happiness">
+          <span>cannot be bought with money.</span></div>
+
+        <div class="btn-row">
+          <button class="btn btn-check" onclick="anCheckFill()">Check Answers</button>
+          <button class="btn btn-reset" onclick="anResetFill()">Reset</button>
+        </div>
+        <div class="feedback-box" id="an-fill-fb"></div>
+      </div>
+
+      <!-- AN EX B: Reading -->
+      <div class="ex-card an-ex-panel" data-anpanel-ex="B" style="--ex-c1: var(--an-secondary); --ex-c2: #14b8a6;">
+        <div class="ex-header">
+          <div class="ex-num">B</div>
+          <div>
+            <div class="ex-title">Reading Comprehension</div>
+            <div class="ex-type-tag">Read the story and answer the questions</div>
+          </div>
+        </div>
+        <div class="instructions"><strong>Instructions:</strong> Read the short story and answer the four questions.</div>
+
+        <div class="an-passage">
+          <h4>The Story of Maya</h4>
+          <p>Maya was a shy girl who had a lot of <span class="hl-an">fear</span> about speaking in public. Every time she had to present in class, her hands would shake. But her teacher, Mr. García, always showed great <span class="hl-an">kindness</span> and encouraged her. He told her that true <span class="hl-an">courage</span> is not the absence of fear — it is acting even when you are afraid. One day, Maya decided to share a poem she had written about <span class="hl-an">freedom</span> and <span class="hl-an">hope</span>. When she finished, the class clapped, and for the first time, Maya felt real <span class="hl-an">happiness</span>. She learned that <span class="hl-an">honesty</span> — being true to yourself — is the greatest form of bravery.</p>
+        </div>
+
+        <div id="an-read-qs">
+          <div class="mc-question" data-correct="b">
+            <p>1. What abstract noun describes Maya's main problem at the beginning?</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anr1" value="a"> A) Happiness</label>
+              <label class="mc-opt"><input type="radio" name="anr1" value="b"> B) Fear</label>
+              <label class="mc-opt"><input type="radio" name="anr1" value="c"> C) Wisdom</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="a">
+            <p>2. What quality did Mr. García show towards Maya?</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anr2" value="a"> A) Kindness</label>
+              <label class="mc-opt"><input type="radio" name="anr2" value="b"> B) Freedom</label>
+              <label class="mc-opt"><input type="radio" name="anr2" value="c"> C) Justice</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="c">
+            <p>3. According to Mr. García, what is true courage?</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anr3" value="a"> A) Never feeling fear.</label>
+              <label class="mc-opt"><input type="radio" name="anr3" value="b"> B) Being the loudest in the room.</label>
+              <label class="mc-opt"><input type="radio" name="anr3" value="c"> C) Acting even when you are afraid.</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="b">
+            <p>4. What abstract noun does the story call "the greatest form of bravery"?</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anr4" value="a"> A) Hope</label>
+              <label class="mc-opt"><input type="radio" name="anr4" value="b"> B) Honesty</label>
+              <label class="mc-opt"><input type="radio" name="anr4" value="c"> C) Courage</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-check" onclick="anCheckRead()">Check Answers</button>
+          <button class="btn btn-reset" onclick="anResetRead()">Reset</button>
+        </div>
+        <div class="feedback-box" id="an-read-fb"></div>
+      </div>
+
+      <!-- AN EX C: Matching -->
+      <div class="ex-card an-ex-panel" data-anpanel-ex="C" style="--ex-c1: #264653; --ex-c2: var(--an-secondary);">
+        <div class="ex-header">
+          <div class="ex-num">C</div>
+          <div>
+            <div class="ex-title">Matching</div>
+            <div class="ex-type-tag">Match each noun with its correct definition</div>
+          </div>
+        </div>
+        <div class="instructions"><strong>Instructions:</strong> Click an abstract noun on the LEFT, then its correct definition on the RIGHT.</div>
+        <div class="example-box"><strong>Example:</strong> "Love" → "A deep feeling of affection."</div>
+
+        <div class="match-grid">
+          <div class="match-col" id="an-match-left">
+            <div class="match-item match-left" data-id="1" onclick="anSelectMatch('left',1)">🕊️ Freedom</div>
+            <div class="match-item match-left" data-id="2" onclick="anSelectMatch('left',2)">🤝 Honesty</div>
+            <div class="match-item match-left" data-id="3" onclick="anSelectMatch('left',3)">⚖️ Justice</div>
+            <div class="match-item match-left" data-id="4" onclick="anSelectMatch('left',4)">🧠 Wisdom</div>
+            <div class="match-item match-left" data-id="5" onclick="anSelectMatch('left',5)">🌈 Hope</div>
+            <div class="match-item match-left" data-id="6" onclick="anSelectMatch('left',6)">🌿 Kindness</div>
+          </div>
+          <div class="match-col" id="an-match-right">
+            <div class="match-item" data-id="A" onclick="anSelectMatch('right','A')">The quality of being good and fair to everyone.</div>
+            <div class="match-item" data-id="B" onclick="anSelectMatch('right','B')">The right to act, speak, or think without restrictions.</div>
+            <div class="match-item" data-id="C" onclick="anSelectMatch('right','C')">Believing that good things will happen.</div>
+            <div class="match-item" data-id="D" onclick="anSelectMatch('right','D')">The quality of always telling the truth.</div>
+            <div class="match-item" data-id="E" onclick="anSelectMatch('right','E')">Being friendly, generous, and caring towards others.</div>
+            <div class="match-item" data-id="F" onclick="anSelectMatch('right','F')">Knowledge and experience used to make good decisions.</div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-reset" onclick="anResetMatch()">Reset Matching</button>
+        </div>
+        <div class="feedback-box" id="an-match-fb"></div>
+      </div>
+
+      <!-- AN EX D: MC -->
+      <div class="ex-card an-ex-panel" data-anpanel-ex="D" style="--ex-c1: #7b2d8b; --ex-c2: var(--pres-cont);">
+        <div class="ex-header">
+          <div class="ex-num">D</div>
+          <div>
+            <div class="ex-title">Multiple Choice</div>
+            <div class="ex-type-tag">Choose the correct abstract noun for each situation</div>
+          </div>
+        </div>
+        <div class="instructions"><strong>Instructions:</strong> Read each sentence and choose the abstract noun that best fits.</div>
+        <div class="example-box"><strong>Example:</strong> "She smiled when she saw her friends — she felt great ___." → ✓ B) happiness</div>
+
+        <div id="an-mc-qs">
+          <div class="mc-question" data-correct="c">
+            <p>1. Tom helped an old woman carry her groceries. He showed great ___.</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anm1" value="a"> A) fear</label>
+              <label class="mc-opt"><input type="radio" name="anm1" value="b"> B) wisdom</label>
+              <label class="mc-opt"><input type="radio" name="anm1" value="c"> C) kindness</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="a">
+            <p>2. Even though she was nervous, she stood up and gave her speech. That is real ___.</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anm2" value="a"> A) courage</label>
+              <label class="mc-opt"><input type="radio" name="anm2" value="b"> B) honesty</label>
+              <label class="mc-opt"><input type="radio" name="anm2" value="c"> C) happiness</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="b">
+            <p>3. The judge made sure everyone was treated fairly. He believed in ___.</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anm3" value="a"> A) freedom</label>
+              <label class="mc-opt"><input type="radio" name="anm3" value="b"> B) justice</label>
+              <label class="mc-opt"><input type="radio" name="anm3" value="c"> C) love</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="a">
+            <p>4. Which of the following is an abstract noun?</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anm4" value="a"> A) friendship</label>
+              <label class="mc-opt"><input type="radio" name="anm4" value="b"> B) mountain</label>
+              <label class="mc-opt"><input type="radio" name="anm4" value="c"> C) pencil</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="c">
+            <p>5. "Dog, pencil, water, and table" are all examples of ___.</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anm5" value="a"> A) abstract nouns</label>
+              <label class="mc-opt"><input type="radio" name="anm5" value="b"> B) abstract adjectives</label>
+              <label class="mc-opt"><input type="radio" name="anm5" value="c"> C) concrete nouns</label>
+            </div>
+          </div>
+          <div class="mc-question" data-correct="b">
+            <p>6. She told the truth even though it was difficult. This shows her ___.</p>
+            <div class="mc-options">
+              <label class="mc-opt"><input type="radio" name="anm6" value="a"> A) fear</label>
+              <label class="mc-opt"><input type="radio" name="anm6" value="b"> B) honesty</label>
+              <label class="mc-opt"><input type="radio" name="anm6" value="c"> C) hope</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-check" onclick="anCheckMC()">Check Answers</button>
+          <button class="btn btn-reset" onclick="anResetMC()">Reset</button>
+        </div>
+        <div class="feedback-box" id="an-mc-fb"></div>
+      </div>
+    </div>
   </div>
 </section>
 
 </main>
 
-<!-- ===== FOOTER ===== -->
 <footer>
-  <p>🎓 <span>Future Forms in English</span> | A2 Level | Made for English Language Learners</p>
-  <p style="margin-top:8px; font-size:0.8rem;">📚 Keep practising every day — every sentence you write is a step forward! 🚀</p>
+  <p>🎓 <span>Future Forms in English</span> · A2 Level · Made for English Language Learners</p>
+  <p style="margin-top:6px; font-size:0.78rem;">Keep practising every day — every sentence you write is a step forward!</p>
 </footer>
 
-<!-- ===== JAVASCRIPT ===== -->
 <script>
-  // ── Utility ──────────────────────────────────────────────
+  // ============ MAIN TAB SWITCHING ============
+  document.querySelectorAll('#tabBar .tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      document.querySelectorAll('#tabBar .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + target).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  // ============ PRACTICE SUB-TAB SWITCHING ============
+  document.querySelectorAll('#practiceNav .ex-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.ex;
+      document.querySelectorAll('#practiceNav .ex-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.ex-panel').forEach(p => p.classList.remove('active'));
+      document.querySelector(`.ex-panel[data-panel="${target}"]`).classList.add('active');
+    });
+  });
+
+  // ============ ABSTRACT NOUNS SUB-NAV ============
+  document.querySelectorAll('.an-sec-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.ansec;
+      document.querySelectorAll('.an-sec-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.an-sub-panel').forEach(p => p.classList.remove('active'));
+      document.querySelector(`.an-sub-panel[data-anpanel="${target}"]`).classList.add('active');
+    });
+  });
+
+  // ============ ABSTRACT NOUNS EXERCISE SWITCHING ============
+  document.querySelectorAll('#anExerciseNav .ex-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.anex;
+      document.querySelectorAll('#anExerciseNav .ex-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.an-ex-panel').forEach(p => p.classList.remove('active'));
+      document.querySelector(`.an-ex-panel[data-anpanel-ex="${target}"]`).classList.add('active');
+    });
+  });
+
+  // ============ UTILITY ============
   function showFeedback(id, type, html) {
     const el = document.getElementById(id);
     el.className = 'feedback-box ' + type;
@@ -1608,41 +2320,26 @@
     el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
-  function countWords(textareaId, counterId) {
-    const text = document.getElementById(textareaId).value.trim();
-    const words = text ? text.split(/\s+/).length : 0;
-    const el = document.getElementById(counterId);
-    el.textContent = words + (counterId === 'wc-writing' ? ' words (aim for 40–60)' : ' words');
-    el.style.color = words >= 40 ? '#06d6a0' : 'var(--muted)';
-  }
-
-  // ── Exercise 1: Multiple Choice ──────────────────────────
+  // ============ EX 1: MC ============
   function checkMC() {
     const questions = document.querySelectorAll('#mc-questions .mc-question');
     let correct = 0;
-    questions.forEach((q, i) => {
+    questions.forEach(q => {
       const ans = q.dataset.correct;
       const selected = q.querySelector('input[type=radio]:checked');
       const opts = q.querySelectorAll('.mc-opt');
-      opts.forEach(o => { o.classList.remove('correct','wrong'); });
+      opts.forEach(o => o.classList.remove('correct','wrong'));
       if (selected) {
         const selectedOpt = selected.closest('.mc-opt');
         if (selected.value === ans) { selectedOpt.classList.add('correct'); correct++; }
         else { selectedOpt.classList.add('wrong'); }
       }
-      // Show correct answer
-      opts.forEach(o => {
-        if (o.querySelector('input').value === ans) o.classList.add('correct');
-      });
+      opts.forEach(o => { if (o.querySelector('input').value === ans) o.classList.add('correct'); });
     });
     const pct = Math.round(correct / questions.length * 100);
     const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
-    const emoji = pct === 100 ? '🎉' : pct >= 50 ? '👍' : '💪';
     showFeedback('mc-feedback', type,
-      `${emoji} You got <strong>${correct} / ${questions.length}</strong> correct! (${pct}%)<br>
-      ${pct === 100 ? 'Perfect score! You really understand future forms!' :
-        pct >= 50 ? 'Good effort! Review the answers highlighted in green.' :
-        'Keep practising! Check the green options to see the correct answers.'}`
+      `You got <strong>${correct} / ${questions.length}</strong> correct (${pct}%). ${pct === 100 ? 'Perfect — you really understand future forms!' : pct >= 50 ? 'Good effort. Review the green-highlighted answers.' : 'Keep practising. The green options show the correct answers.'}`
     );
   }
   function resetMC() {
@@ -1651,7 +2348,7 @@
     document.getElementById('mc-feedback').style.display = 'none';
   }
 
-  // ── Exercise 2: Fill in the Blanks ────────────────────────
+  // ============ EX 2: FILL ============
   function checkFill() {
     const inputs = document.querySelectorAll('[id^="fill"]');
     let correct = 0;
@@ -1660,13 +2357,12 @@
       const ans = inp.dataset.answer.toLowerCase();
       inp.classList.remove('correct','wrong');
       if (user === ans) { inp.classList.add('correct'); correct++; }
-      else { inp.classList.add('wrong'); inp.title = '✅ Correct: ' + inp.dataset.answer; }
+      else { inp.classList.add('wrong'); inp.title = '✓ Correct: ' + inp.dataset.answer; }
     });
     const pct = Math.round(correct / inputs.length * 100);
     const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
     showFeedback('fill-feedback', type,
-      `✏️ Score: <strong>${correct} / ${inputs.length}</strong> (${pct}%)<br>
-      <div class='answer-reveal'>Red inputs show mistakes. Hover over them to see the correct answer. Check the Answer Key below for all correct forms.</div>`
+      `Score: <strong>${correct} / ${inputs.length}</strong> (${pct}%). <div class='answer-reveal'>Hover over red inputs to see the correct answer.</div>`
     );
   }
   function resetFill() {
@@ -1674,13 +2370,12 @@
     document.getElementById('fill-feedback').style.display = 'none';
   }
 
-  // ── Exercise 3: Matching ─────────────────────────────────
+  // ============ EX 3: MATCHING ============
   const matchAnswers = { 1:'A', 2:'B', 3:'C', 4:'D', 5:'E', 6:'F' };
   let matchState = { leftSelected: null, rightSelected: null, matched: [] };
 
   function selectMatch(side, id) {
     if (matchState.matched.includes(String(id))) return;
-
     if (side === 'left') {
       document.querySelectorAll('#match-left .match-item').forEach(el => el.classList.remove('selected'));
       if (matchState.leftSelected === id) { matchState.leftSelected = null; return; }
@@ -1706,9 +2401,7 @@
         matchState.matched.push(String(lId), rId);
         const total = Object.keys(matchAnswers).length;
         const done = matchState.matched.filter(x => !isNaN(x)).length;
-        if (done === total) {
-          showFeedback('match-feedback','success','🎉 Excellent! You matched all pairs correctly!');
-        }
+        if (done === total) showFeedback('match-feedback','success','Excellent! You matched all pairs correctly.');
       } else {
         leftEl.classList.add('wrong-match'); rightEl.classList.add('wrong-match');
         setTimeout(() => {
@@ -1723,10 +2416,9 @@
 
   function resetMatch() {
     matchState = { leftSelected: null, rightSelected: null, matched: [] };
-    document.querySelectorAll('.match-item').forEach(el => {
+    document.querySelectorAll('#match-left .match-item, #match-right .match-item').forEach(el => {
       el.classList.remove('selected','matched','wrong-match');
     });
-    // Re-attach events
     document.querySelectorAll('#match-left .match-item').forEach(el => {
       el.onclick = () => selectMatch('left', parseInt(el.dataset.id));
     });
@@ -1736,7 +2428,7 @@
     document.getElementById('match-feedback').style.display = 'none';
   }
 
-  // ── Exercise 4: Reading Comprehension ────────────────────
+  // ============ EX 4: READ ============
   function checkRead() {
     const questions = document.querySelectorAll('#read-questions .mc-question');
     let correct = 0;
@@ -1755,8 +2447,7 @@
     const pct = Math.round(correct / questions.length * 100);
     const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
     showFeedback('read-feedback', type,
-      `📖 Reading score: <strong>${correct} / ${questions.length}</strong> (${pct}%)<br>
-      ${pct === 100 ? 'Amazing! You understood the text perfectly!' : 'Read the text again and look for the future form clues.'}`
+      `Reading score: <strong>${correct} / ${questions.length}</strong> (${pct}%). ${pct === 100 ? 'Amazing! You understood the text perfectly.' : 'Read the text again and look for the future form clues.'}`
     );
   }
   function resetRead() {
@@ -1765,7 +2456,7 @@
     document.getElementById('read-feedback').style.display = 'none';
   }
 
-  // ── Exercise 5: Correct the Mistakes ─────────────────────
+  // ============ EX 5: CORRECTIONS ============
   function checkCorrections() {
     const ids = ['cor1','cor2','cor3','cor4','cor5'];
     let correct = 0;
@@ -1774,17 +2465,14 @@
       const user = inp.value.trim().toLowerCase();
       const ans = inp.dataset.answer.toLowerCase();
       inp.classList.remove('correct','wrong');
-      // Flexible: check if user answer contains the key words
       const keywords = ans.split(' ').filter(w => w.length > 3);
       const hits = keywords.filter(k => user.includes(k)).length;
       if (user === ans || hits >= Math.ceil(keywords.length * 0.6) || (ans === 'correct' && (user.includes('correct') || user === ''))) {
         inp.classList.add('correct'); correct++;
-      } else { inp.classList.add('wrong'); inp.title = '✅ ' + inp.dataset.hint; }
+      } else { inp.classList.add('wrong'); inp.title = '✓ ' + inp.dataset.hint; }
     });
     const type = correct >= 4 ? 'success' : correct >= 2 ? 'partial' : 'fail';
-    showFeedback('cor-feedback', type,
-      `🔍 Score: <strong>${correct} / 5</strong><br>Hover over red boxes for the correct answer hint. Full answers in the Answer Key section!`
-    );
+    showFeedback('cor-feedback', type, `Score: <strong>${correct} / 5</strong>. Hover over red boxes for hints. Full answers in the Answer Key tab.`);
   }
   function resetCorrections() {
     ['cor1','cor2','cor3','cor4','cor5'].forEach(id => {
@@ -1793,7 +2481,7 @@
     document.getElementById('cor-feedback').style.display = 'none';
   }
 
-  // ── Exercise 6: Identify ──────────────────────────────────
+  // ============ EX 6: IDENTIFY ============
   function checkIdentify() {
     const ids = ['id1','id2','id3','id4','id5','id6'];
     let correct = 0;
@@ -1807,8 +2495,7 @@
     const pct = Math.round(correct / ids.length * 100);
     const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
     showFeedback('id-feedback', type,
-      `🏷️ Score: <strong>${correct} / ${ids.length}</strong> (${pct}%)<br>
-      ${pct === 100 ? '⭐ Perfect! You can identify all future forms!' : 'Review the grammar cards at the top and try again!'}`
+      `Score: <strong>${correct} / ${ids.length}</strong> (${pct}%). ${pct === 100 ? 'Perfect! You can identify all future forms.' : 'Review the grammar tab and try again.'}`
     );
   }
   function resetIdentify() {
@@ -1818,19 +2505,10 @@
     document.getElementById('id-feedback').style.display = 'none';
   }
 
-  // ── Exercise 7: Complete ──────────────────────────────────
+  // ============ EX 7: COMPLETE ============
   ['comp1','comp2','comp3','comp4'].forEach((id,i) => {
-    document.getElementById(id).addEventListener('input', () => {
-      countWords(id, 'wc'+(i+1));
-    });
+    document.getElementById(id).addEventListener('input', () => countWords(id, 'wc'+(i+1)));
   });
-  function countWords(textareaId, counterId) {
-    const t = document.getElementById(textareaId).value.trim();
-    const w = t ? t.split(/\s+/).length : 0;
-    const el = document.getElementById(counterId);
-    if(el) el.textContent = w + ' words';
-  }
-
   function checkComplete() {
     const ids = ['comp1','comp2','comp3','comp4'];
     const patterns = [
@@ -1840,10 +2518,10 @@
       /\bgoing to\b/i
     ];
     const hints = [
-      'Use: "am/is/are + verb-ing" (present continuous)',
-      'Use: "starts/finishes/begins at [time]" (present simple)',
-      'Use: "will + base verb" (will)',
-      'Use: "am/is/are going to + base verb" (be going to)'
+      'Use: "am/is/are + verb-ing"',
+      'Use: "starts/finishes/begins at [time]"',
+      'Use: "will + base verb"',
+      'Use: "am/is/are going to + base verb"'
     ];
     let filled = 0; let issues = [];
     ids.forEach((id, i) => {
@@ -1857,20 +2535,17 @@
     });
     const type = filled === 4 ? 'success' : filled >= 2 ? 'partial' : 'fail';
     const issueList = issues.length ? '<br>⚠️ ' + issues.join('<br>⚠️ ') : '';
-    showFeedback('comp-feedback', type,
-      `✏️ <strong>${filled} / 4</strong> sentences use the correct form!${issueList}`
-    );
+    showFeedback('comp-feedback', type, `<strong>${filled} / 4</strong> sentences use the correct form.${issueList}`);
   }
   function resetComplete() {
-    ['comp1','comp2','comp3','comp4'].forEach(id => {
+    ['comp1','comp2','comp3','comp4'].forEach((id, i) => {
       const el = document.getElementById(id); el.value=''; el.classList.remove('correct','wrong');
-      const i = ['comp1','comp2','comp3','comp4'].indexOf(id)+1;
-      const wcel = document.getElementById('wc'+i); if(wcel) wcel.textContent='0 words';
+      const wcel = document.getElementById('wc'+(i+1)); if(wcel) wcel.textContent='0 words';
     });
     document.getElementById('comp-feedback').style.display = 'none';
   }
 
-  // ── Exercise 8: Writing ───────────────────────────────────
+  // ============ EX 8: WRITING ============
   document.getElementById('writing1').addEventListener('input', () => countWords('writing1','wc-writing'));
   function countWords(id, wid) {
     const t = document.getElementById(id).value.trim();
@@ -1879,10 +2554,9 @@
     if(!el) return;
     if(wid==='wc-writing') {
       el.textContent = w + ' words (aim for 40–60)';
-      el.style.color = w >= 40 ? '#06d6a0' : 'var(--muted)';
+      el.style.color = w >= 40 ? 'var(--pres-simp)' : 'var(--muted)';
     } else { el.textContent = w + ' words'; }
   }
-
   function checkWriting() {
     const text = document.getElementById('writing1').value.trim();
     const words = text ? text.split(/\s+/).length : 0;
@@ -1894,13 +2568,13 @@
     ];
     const formCount = checks.filter(Boolean).length;
     if (words < 20) {
-      showFeedback('write-feedback','fail','📝 Please write at least 20 words!'); return;
+      showFeedback('write-feedback','fail','Please write at least 20 words.'); return;
     }
     const type = formCount >= 4 && words >= 40 ? 'success' : formCount >= 2 ? 'partial' : 'fail';
     const msgs = {
-      success: `🌟 <strong>Excellent writing!</strong> You used ${words} words and checked all 4 future forms! Great work!`,
-      partial: `👍 Good effort! ${words} words written. You checked ${formCount}/4 forms. Try to include all four future forms in your paragraph.`,
-      fail: `💪 Keep trying! Make sure to include examples of all 4 future forms and check the boxes. Write at least 40 words.`
+      success: `Excellent writing! ${words} words and all 4 future forms checked. Great work!`,
+      partial: `Good effort! ${words} words. You checked ${formCount}/4 forms. Try to include all four.`,
+      fail: `Keep trying! Include examples of all 4 future forms and check the boxes. Write at least 40 words.`
     };
     showFeedback('write-feedback', type, msgs[type]);
   }
@@ -1912,24 +2586,215 @@
     document.getElementById('write-feedback').style.display = 'none';
   }
 
-  // ── Reflection ────────────────────────────────────────────
+  // ============ ANSWER KEY GATE ============
+  const AK_PASSWORD = 'teacher123';
+  function unlockAnswerKey() {
+    const val = document.getElementById('ak-password-input').value.trim();
+    const errEl = document.getElementById('ak-error');
+    if (val === AK_PASSWORD) {
+      document.getElementById('ak-gate').style.display = 'none';
+      document.getElementById('ak-content').style.display = 'block';
+      errEl.textContent = '';
+    } else {
+      errEl.textContent = '❌ Incorrect password. Please try again.';
+      const inp = document.getElementById('ak-password-input');
+      inp.style.borderColor = 'var(--going)';
+      setTimeout(() => { inp.style.borderColor = 'rgba(255,255,255,0.15)'; }, 1800);
+      inp.select();
+    }
+  }
+  function lockAnswerKey() {
+    document.getElementById('ak-content').style.display = 'none';
+    document.getElementById('ak-gate').style.display = 'block';
+    document.getElementById('ak-password-input').value = '';
+    document.getElementById('ak-error').textContent = '';
+  }
+  function toggleAKPassword() {
+    const inp = document.getElementById('ak-password-input');
+    const eye = document.getElementById('ak-eye-btn');
+    if (inp.type === 'password') { inp.type = 'text'; eye.textContent = '🙈'; }
+    else { inp.type = 'password'; eye.textContent = '👁️'; }
+  }
+
+  // ============ REFLECTION ============
   function submitReflection() {
-    const txt = document.querySelector('.reflection-textarea').value.trim();
+    const txt = document.getElementById('reflection-text').value.trim();
     const fb = document.getElementById('reflection-feedback');
     if (txt.length < 20) {
-      fb.innerHTML = '⚠️ Please write at least 2 sentences!';
+      fb.innerHTML = '⚠️ Please write at least 2 sentences.';
       fb.style.opacity = 1;
     } else {
-      fb.innerHTML = '🌟 Thank you for your reflection! Every time you write in English, you improve. Keep going! 🚀';
+      fb.innerHTML = '🌟 Thank you for your reflection! Every time you write in English, you improve. Keep going!';
       fb.style.opacity = 1;
     }
   }
 
-  // ── Scroll Animation ──────────────────────────────────────
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(e => { if(e.isIntersecting) { e.target.style.animationDelay='0.1s'; } });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.ex-card, .form-card, .video-card').forEach(el => observer.observe(el));
+  // ============ ABSTRACT NOUNS PASSWORD ============
+  const AN_PASSWORD = 'ASPAEN23';
+  function anUnlock() {
+    const val = document.getElementById('an-pw-input').value.trim();
+    const errEl = document.getElementById('an-error');
+    if (val === AN_PASSWORD) {
+      document.getElementById('an-gate').style.display = 'none';
+      document.getElementById('an-content').style.display = 'block';
+      errEl.textContent = '';
+    } else {
+      errEl.textContent = '❌ Incorrect password. Please try again.';
+      const inp = document.getElementById('an-pw-input');
+      inp.style.borderColor = 'var(--going)';
+      setTimeout(() => { inp.style.borderColor = 'rgba(255,255,255,0.15)'; }, 1800);
+      inp.select();
+    }
+  }
+  function anLock() {
+    document.getElementById('an-content').style.display = 'none';
+    document.getElementById('an-gate').style.display = 'block';
+    document.getElementById('an-pw-input').value = '';
+    document.getElementById('an-error').textContent = '';
+  }
+  function anToggleEye() {
+    const inp = document.getElementById('an-pw-input');
+    const eye = document.getElementById('an-eye');
+    if (inp.type === 'password') { inp.type = 'text'; eye.textContent = '🙈'; }
+    else { inp.type = 'password'; eye.textContent = '👁️'; }
+  }
+
+  // ============ AN EX A: FILL ============
+  function anCheckFill() {
+    const ids = ['an-f1','an-f2','an-f3','an-f4','an-f5','an-f6','an-f7','an-f8'];
+    let correct = 0;
+    ids.forEach(id => {
+      const inp = document.getElementById(id);
+      const user = inp.value.trim().toLowerCase();
+      const ans = inp.dataset.answer.toLowerCase();
+      inp.classList.remove('correct','wrong');
+      if (user === ans) { inp.classList.add('correct'); correct++; }
+      else { inp.classList.add('wrong'); inp.title = '✓ Answer: ' + inp.dataset.answer; }
+    });
+    const pct = Math.round(correct / ids.length * 100);
+    const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
+    showFeedback('an-fill-fb', type,
+      `Score: <strong>${correct} / ${ids.length}</strong> (${pct}%). ${pct === 100 ? 'Perfect! You know all these abstract nouns.' : 'Hover over red boxes for the correct answer.'}`
+    );
+  }
+  function anResetFill() {
+    ['an-f1','an-f2','an-f3','an-f4','an-f5','an-f6','an-f7','an-f8'].forEach(id => {
+      const i = document.getElementById(id);
+      i.value = ''; i.classList.remove('correct','wrong'); i.title = '';
+    });
+    document.getElementById('an-fill-fb').style.display = 'none';
+  }
+
+  // ============ AN EX B: READING ============
+  function anCheckRead() {
+    const qs = document.querySelectorAll('#an-read-qs .mc-question');
+    let correct = 0;
+    qs.forEach(q => {
+      const ans = q.dataset.correct;
+      const sel = q.querySelector('input[type=radio]:checked');
+      q.querySelectorAll('.mc-opt').forEach(o => o.classList.remove('correct','wrong'));
+      if (sel) {
+        const selOpt = sel.closest('.mc-opt');
+        if (sel.value === ans) { selOpt.classList.add('correct'); correct++; }
+        else { selOpt.classList.add('wrong'); }
+      }
+      q.querySelectorAll('.mc-opt').forEach(o => {
+        if (o.querySelector('input').value === ans) o.classList.add('correct');
+      });
+    });
+    const pct = Math.round(correct / qs.length * 100);
+    const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
+    showFeedback('an-read-fb', type,
+      `Reading score: <strong>${correct} / ${qs.length}</strong> (${pct}%). ${pct === 100 ? 'Excellent! You understood the story perfectly.' : 'Re-read the text and look for the highlighted abstract nouns.'}`
+    );
+  }
+  function anResetRead() {
+    document.querySelectorAll('#an-read-qs input[type=radio]').forEach(r => r.checked = false);
+    document.querySelectorAll('#an-read-qs .mc-opt').forEach(o => o.classList.remove('correct','wrong'));
+    document.getElementById('an-read-fb').style.display = 'none';
+  }
+
+  // ============ AN EX C: MATCHING ============
+  const anMatchAnswers = { 1:'B', 2:'D', 3:'A', 4:'F', 5:'C', 6:'E' };
+  let anMatchState = { left: null, right: null, matched: [] };
+
+  function anSelectMatch(side, id) {
+    if (anMatchState.matched.includes(String(id))) return;
+    if (side === 'left') {
+      document.querySelectorAll('#an-match-left .match-item').forEach(e => e.classList.remove('selected'));
+      if (anMatchState.left === id) { anMatchState.left = null; return; }
+      anMatchState.left = id;
+      document.querySelector(`#an-match-left [data-id="${id}"]`).classList.add('selected');
+    } else {
+      document.querySelectorAll('#an-match-right .match-item').forEach(e => e.classList.remove('selected'));
+      if (anMatchState.right === id) { anMatchState.right = null; return; }
+      anMatchState.right = id;
+      document.querySelector(`#an-match-right [data-id="${id}"]`).classList.add('selected');
+    }
+    if (anMatchState.left !== null && anMatchState.right !== null) {
+      const lId = anMatchState.left, rId = anMatchState.right;
+      const lEl = document.querySelector(`#an-match-left [data-id="${lId}"]`);
+      const rEl = document.querySelector(`#an-match-right [data-id="${rId}"]`);
+      if (anMatchAnswers[lId] === rId) {
+        lEl.classList.remove('selected'); lEl.classList.add('matched');
+        rEl.classList.remove('selected'); rEl.classList.add('matched');
+        lEl.onclick = null; rEl.onclick = null;
+        anMatchState.matched.push(String(lId), rId);
+        const done = anMatchState.matched.filter(x => !isNaN(x)).length;
+        if (done === Object.keys(anMatchAnswers).length)
+          showFeedback('an-match-fb','success','Perfect! All pairs matched correctly.');
+      } else {
+        lEl.classList.add('wrong-match'); rEl.classList.add('wrong-match');
+        setTimeout(() => {
+          lEl.classList.remove('wrong-match','selected');
+          rEl.classList.remove('wrong-match','selected');
+        }, 650);
+      }
+      anMatchState.left = null; anMatchState.right = null;
+    }
+  }
+  function anResetMatch() {
+    anMatchState = { left: null, right: null, matched: [] };
+    document.querySelectorAll('#an-match-left .match-item, #an-match-right .match-item').forEach(el => {
+      el.classList.remove('selected','matched','wrong-match');
+    });
+    document.querySelectorAll('#an-match-left .match-item').forEach(el => {
+      el.onclick = () => anSelectMatch('left', parseInt(el.dataset.id));
+    });
+    document.querySelectorAll('#an-match-right .match-item').forEach(el => {
+      el.onclick = () => anSelectMatch('right', el.dataset.id);
+    });
+    document.getElementById('an-match-fb').style.display = 'none';
+  }
+
+  // ============ AN EX D: MC ============
+  function anCheckMC() {
+    const qs = document.querySelectorAll('#an-mc-qs .mc-question');
+    let correct = 0;
+    qs.forEach(q => {
+      const ans = q.dataset.correct;
+      const sel = q.querySelector('input[type=radio]:checked');
+      q.querySelectorAll('.mc-opt').forEach(o => o.classList.remove('correct','wrong'));
+      if (sel) {
+        const selOpt = sel.closest('.mc-opt');
+        if (sel.value === ans) { selOpt.classList.add('correct'); correct++; }
+        else { selOpt.classList.add('wrong'); }
+      }
+      q.querySelectorAll('.mc-opt').forEach(o => {
+        if (o.querySelector('input').value === ans) o.classList.add('correct');
+      });
+    });
+    const pct = Math.round(correct / qs.length * 100);
+    const type = pct === 100 ? 'success' : pct >= 50 ? 'partial' : 'fail';
+    showFeedback('an-mc-fb', type,
+      `Score: <strong>${correct} / ${qs.length}</strong> (${pct}%). ${pct === 100 ? 'Outstanding! You are an abstract noun expert.' : pct >= 50 ? 'Good work! Check the green options for correct answers.' : 'Review the notes above and try again — you can do it.'}`
+    );
+  }
+  function anResetMC() {
+    document.querySelectorAll('#an-mc-qs input[type=radio]').forEach(r => r.checked = false);
+    document.querySelectorAll('#an-mc-qs .mc-opt').forEach(o => o.classList.remove('correct','wrong'));
+    document.getElementById('an-mc-fb').style.display = 'none';
+  }
 </script>
 </body>
 </html>
